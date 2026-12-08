@@ -40,7 +40,7 @@ To distinguish current capabilities from planned additions inside the diagrams b
 ## CareerCrucible Value Injection Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     %% ==========================================
     %% CANDIDATE TRACK & TOOL INJECTIONS
     %% ==========================================
@@ -69,13 +69,13 @@ flowchart LR
         CC_Post_A["UC-IC-01: Personal 'How to Work With Me' Bio"]
         CC_Post_IP["UC-IC-02: Ongoing Win & STAR Logging"]
 
-        C1 --> CC_Prep_A --> CC_Prep_P --> C2
-        C2 --> CC_Eval_A --> C3
-        C3 --> CC_App_A --> CC_App_P --> C4
+        C1 --- CC_Prep_A --- CC_Prep_P --> C2
+        C2 --- CC_Eval_A --> C3
+        C3 --- CC_App_A --- CC_App_P --> C4
         C4 --> C5
-        C5 --> CC_Int_A --> CC_Int_P --> C6
+        C5 --- CC_Int_A --- CC_Int_P --> C6
         C6 --> C7
-        C7 --> CC_Offer_P -. "Hired" .-> CC_Post_A --> CC_Post_IP
+        C7 --- CC_Offer_P -. "Hired" .-> CC_Post_A --- CC_Post_IP
     end
 
     %% ==========================================
@@ -104,23 +104,19 @@ flowchart LR
         
         CC_Team_A["UC-HM-08: 'How to Work With Me' Team Charter<br/>UC-HM-07: Team Skill-Bottleneck Audit"]
 
-        E1 --> CC_Cal_A --> E2
-        E2 --> CC_PostJob_IP --> E3
-        E3 --> CC_Screen_A --> CC_Screen_P --> E4
-        E4 --> CC_Panel_A --> E5
-        E5 --> CC_Debrief_P --> E6
-        E6 --> CC_Close_P -. "Hired" .-> CC_Team_A
+        E1 --- CC_Cal_A --> E2
+        E2 --- CC_PostJob_IP --> E3
+        E3 --- CC_Screen_A --- CC_Screen_P --> E4
+        E4 --- CC_Panel_A --> E5
+        E5 --- CC_Debrief_P --> E6
+        E6 --- CC_Close_P -. "Hired" .-> CC_Team_A
     end
-
-    %% Anchor subgraphs side-by-side
-    CandidateSide ~~~ EmployerSide
 
     %% ==========================================
     %% CROSS-WORKFLOW CONVERSATION BRIDGES
     %% ==========================================
     CC_PostJob_IP -. "Calibrated JD Published" .-> C2
-    CC_App_A -. "Structured Evidence" .-> CC_Screen_A
-    CC_App_P -. "Referral & Summary" .-> CC_Screen_P
+    CC_App_A & CC_App_P -. "Structured Evidence & Referral" .-> CC_Screen_A & CC_Screen_P
     E3 <--> |"Calibrated Screen"| C4
     CC_Panel_A <--> |"Calibrated 4-Tier Interview"| CC_Int_A
     CC_Debrief_P -. "Constructive Digest" .-> CC_Int_P
@@ -132,20 +128,24 @@ flowchart LR
     %% ==========================================
     classDef candidateNode fill:#e8f1fb,stroke:#2b6cb0,stroke-width:2px,color:#1a365d
     classDef employerNode fill:#e6f4ea,stroke:#2f855a,stroke-width:2px,color:#1c4532
+    
+    %% Status-Specific Tool Styles
     classDef toolAvailable fill:#fefcbf,stroke:#b7791f,stroke-width:2.5px,color:#744210,font-weight:bold
     classDef toolInProgress fill:#feebc8,stroke:#dd6b20,stroke-width:2.5px,stroke-dasharray: 5 5,color:#7b341e,font-weight:bold
     classDef toolPlanned fill:#fff5f5,stroke:#c53030,stroke-width:2px,stroke-dasharray: 2 4,color:#742a2a,font-weight:bold
+    
     classDef candidateGroup fill:#f7fafc,stroke:#90cdf4,stroke-width:2px,color:#2b6cb0
     classDef employerGroup fill:#f7fafc,stroke:#9ae6b4,stroke-width:2px,color:#2f855a
 
     class C1,C2,C3,C4,C5,C6,C7 candidateNode
     class E1,E2,E3,E4,E5,E6 employerNode
+    
     class CC_Prep_A,CC_Eval_A,CC_App_A,CC_Int_A,CC_Post_A,CC_Cal_A,CC_Screen_A,CC_Panel_A,CC_Team_A toolAvailable
     class CC_Post_IP,CC_PostJob_IP toolInProgress
     class CC_Prep_P,CC_App_P,CC_Int_P,CC_Offer_P,CC_Screen_P,CC_Debrief_P,CC_Close_P toolPlanned
+    
     class CandidateSide candidateGroup
     class EmployerSide employerGroup
-
 ```
 
 ---
