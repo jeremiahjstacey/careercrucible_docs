@@ -45,6 +45,7 @@ flowchart TD
     %% CANDIDATE TRACK & TOOL INJECTIONS
     %% ==========================================
     subgraph CandidateSide ["Candidate Side (Job Seeker & Post-Hire)"]
+        direction TD
         C1["1. Preparation & Positioning"]
         CC_Prep_A["UC-CN-01: Discover Target Roles<br/>UC-CN-05: Map STAR Stories to Competencies"]
         CC_Prep_P["UC-CN-11: Translate Career-Pivot Experience"]
@@ -81,6 +82,7 @@ flowchart TD
     %% EMPLOYER TRACK & TOOL INJECTIONS
     %% ==========================================
     subgraph EmployerSide ["Employer Side (Hiring Manager & Panel)"]
+        direction TD
         E1["1. Intake & Calibration"]
         CC_Cal_A["UC-HM-01: Team Operating Profile<br/>UC-HM-02: Market Benchmark<br/>UC-HM-03: Role-Drift Audit<br/>UC-HM-12: Perception vs. Team Reality Brief"]
         
