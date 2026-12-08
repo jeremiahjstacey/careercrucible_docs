@@ -1,8 +1,10 @@
+<div align="right"><small>© 2026 Jeremiah Stacey. All rights reserved.</small></div>
 
 <div align="center">
   <img src="docs/assets/careercrucible_banner.svg" alt="CareerCrucible — Forging Grounded Career Relationships." width="100%" />
 </div>
-<div align="right"><small>© 2026 Jeremiah Stacey. All rights reserved.</small></div>
+
+> **CareerCrucible is a two-sided, plain-text career and hiring calibration system rather than a one-sided resume generator.** While traditional resume sites focus on formatting templates or stuffing keywords to beat an Applicant Tracking System (ATS), CareerCrucible aligns both the job seeker and the hiring team around verifiable proof and real day-to-day working norms.
 
 ---
 
