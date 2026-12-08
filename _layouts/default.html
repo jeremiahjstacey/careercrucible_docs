@@ -7,6 +7,26 @@
     {% seo %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
+    <style>
+      /* Break the Mermaid diagram out of the narrow 1012px container */
+      pre:has(code.language-mermaid) {
+        background: transparent;
+        border: none;
+        padding: 0;
+        width: 95vw;
+        max-width: 1800px;
+        margin-left: 50%;
+        transform: translateX(-50%);
+        overflow-x: auto;
+        text-align: center;
+      }
+
+      /* Ensure the SVG scales cleanly without shrinking text too small */
+      pre:has(code.language-mermaid) svg {
+        max-width: 100% !important;
+        height: auto !important;
+      }
+    </style>
   </head>
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
@@ -24,8 +44,16 @@
     </div>
 
     <script type="module">
-      import mermaid from 'https://cdn.jsdelivr.net';
-      mermaid.initialize({ startOnLoad: false, theme: 'default' });
+      import mermaid from 'https://jsdelivr.net';
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'default',
+        flowchart: {
+          useMaxWidth: false,
+          nodeSpacing: 40,
+          rankSpacing: 60
+        }
+      });
       await mermaid.run({
         querySelector: 'code.language-mermaid',
       });
