@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <title>CareerCrucible — Forging Grounded Career Relationships.</title>
+  <desc>GitHub project header and social banner pairing the interlocking CareerCrucible geometric emblem with the wordmark and slogan.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#edf2f7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+
+  <!-- Interlocking Emblem (Left) -->
+  <g transform="translate(80, 128) scale(0.75)">
+    <polygon points="216,96 96,216 96,296 216,416 266,366 242,342 216,368 130,282 130,230 216,144 242,170 266,146" fill="#132e53"/>
+    <polygon points="296,96 416,216 416,296 296,416 246,366 270,342 296,368 382,282 382,230 296,144 270,170 246,146" fill="#366b9c"/>
+    <polygon points="274,174 356,256 274,338 250,314 308,256 250,198" fill="#132e53"/>
+    <polygon points="238,174 156,256 238,338 262,314 204,256 262,198" fill="#366b9c"/>
+    <polygon points="256,208 268,244 304,256 268,268 256,304 244,268 208,256 244,244" fill="#c9962c"/>
+  </g>
+
+  <!-- Wordmark, Divider & Slogan (Right) -->
+  <g transform="translate(470, 270)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-1.5" fill="#132e53">Career<tspan fill="#366b9c">Crucible</tspan></text>
+    <rect x="2" y="28" width="710" height="4" rx="2" fill="#c9962c"/>
+    <text x="2" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="500" letter-spacing="0.2" fill="#366b9c">Forging Grounded Career Relationships.</text>
+  </g>
+</svg>

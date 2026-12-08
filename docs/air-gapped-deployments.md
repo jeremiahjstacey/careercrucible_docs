@@ -1,0 +1,36 @@
+# Running CareerCrucible in Air-Gapped & Intranet Environments
+
+> **In Plain English:** *"Air-gapped"* simply means running AI tools inside a locked-down corporate or government network with no outside internet access. Because **CareerCrucible** runs entirely on plain-text files, HR teams and employees can use it on internal company AI tools without sending sensitive career or applicant data to public cloud servers.
+
+**CareerCrucible** is designed with **zero external dependencies**—no cloud APIs, no Python or Node package installs, no LaTeX compilers, and no third-party SaaS plugins. Every workflow runs natively on plain text and Markdown inside local models (such as Ollama, vLLM, or LM Studio) or restricted corporate intranet chat interfaces.
+
+---
+
+## What Works Natively vs. Offline Adjustments
+
+| Workflow | Offline / Intranet Behavior | Recommended Adjustment |
+| :--- | :--- | :--- |
+| **Resume Normalization, Fit Scoring & Tailoring** | **100% Native** | Self-contained in chat context; works identically offline. |
+| **Hiring Panel Normalization & Calibration** | **100% Native** | Ideal for HR and engineering teams prohibited from sending candidate personal data to public cloud tools. |
+| **Skill Gap & Upskilling Discovery** | **Works from model knowledge (no live link checks)** | Without internet access, offline models cannot verify live URLs. Ask the model to output **skill topics, official documentation names, or internal training subjects** rather than clickable links. |
+| **`.docx` Document Export** | **Depends on chat environment** | If your intranet chat UI lacks a file-generation sandbox, instruct the model to output **clean Markdown** and convert locally via Word or Pandoc. |
+| **Smaller Local Models (7B–14B parameters)** | **High reliability via modular inputs** | Provide **only** the specific plain-text profile sections needed for the active step rather than pasting everything at once to keep context windows lean. |
+
+---
+
+## Dual-Profile Pattern for Restricted Environments
+If you work on proprietary, regulated, or classified programs:
+1. **Internal Plain-Text Profile:** Maintain a private profile on your approved intranet AI with full project context to generate internal promotion packets, transfer applications, and team onboarding bios.
+2. **Sanitized External Profile:** Maintain a separate public-safe profile with generalized metrics and industry-standard terminology for external job applications.
+
+---
+
+© 2026 Jeremiah Stacey. All rights reserved.
+
+<!--
+Copyright (c) 2026 Jeremiah Stacey. All rights reserved.
+This repository has no open-source license. You may view and fork this repository
+on GitHub under GitHub's Terms of Service, but you may not copy, modify,
+distribute, or use this content without explicit written permission.
+See: https://github.com
+-->
