@@ -44,7 +44,7 @@ To distinguish current capabilities from planned additions inside the diagrams b
 config:
   layout: elk
 ---
-flowchart TD
+flowchart LR
     %% ==========================================
     %% CANDIDATE TRACK & TOOL INJECTIONS
     %% ==========================================
