@@ -3,14 +3,16 @@
 
   document.addEventListener('DOMContentLoaded', async () => {
     mermaid.initialize({ startOnLoad: false, theme: 'default' });
+    const codeBlocks = document.querySelectorAll(
+      'div.language-mermaid code, pre > code.language-mermaid'
+    );
 
-    const codeBlocks = document.querySelectorAll('pre > code.language-mermaid');
     codeBlocks.forEach((codeBlock) => {
-      const pre = codeBlock.parentElement;
+      const container = codeBlock.closest('div.language-mermaid') || codeBlock.parentElement;
       const div = document.createElement('div');
       div.className = 'mermaid';
       div.textContent = codeBlock.textContent;
-      pre.replaceWith(div);
+      container.replaceWith(div);
     });
 
     await mermaid.run({ querySelector: '.mermaid' });
