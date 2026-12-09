@@ -40,11 +40,8 @@ To distinguish current capabilities from planned additions inside the diagrams b
 ## CareerCrucible Value Injection Architecture
 
 ```mermaid
----
-config:
-  layout: elk
----
-flowchart LR
+
+flowchart TD
     %% ==========================================
     %% CANDIDATE TRACK & TOOL INJECTIONS
     %% ==========================================
@@ -115,16 +112,6 @@ flowchart LR
         E5 --- CC_Debrief_P --> E6
         E6 --- CC_Close_P -. "Hired" .-> CC_Team_A
     end
-
-  %% ==========================================
-  %% HORIZONTAL ROW ALIGNMENT ANCHORS
-  %% ==========================================
-  C1 ~~~ E1
-  C2 ~~~ E2
-  C4 ~~~ E3
-  C5 ~~~ E4
-  C6 ~~~ E5
-  C7 ~~~ E6
 
     %% ==========================================
     %% CROSS-WORKFLOW CONVERSATION BRIDGES
