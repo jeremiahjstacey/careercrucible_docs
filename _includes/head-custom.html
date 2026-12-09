@@ -3,18 +3,29 @@
 
   document.addEventListener('DOMContentLoaded', async () => {
     mermaid.initialize({ startOnLoad: false, theme: 'default' });
-    const codeBlocks = document.querySelectorAll(
-      'div.language-mermaid code, pre > code.language-mermaid'
+
+    const targets = document.querySelectorAll(
+      'div.language-mermaid, pre > code.language-mermaid, pre.mermaid'
     );
 
-    codeBlocks.forEach((codeBlock) => {
-      const container = codeBlock.closest('div.language-mermaid') || codeBlock.parentElement;
+    targets.forEach((el) => {
+      const code = el.querySelector('code') || el;
       const div = document.createElement('div');
       div.className = 'mermaid';
-      div.textContent = codeBlock.textContent;
-      container.replaceWith(div);
+      div.textContent = code.textContent.trim();
+      el.replaceWith(div);
     });
 
-    await mermaid.run({ querySelector: '.mermaid' });
-  });
+    try {
+      await mermaid.run({ querySelector: '.mermaid' });
+    } catch (err) {
+      console.error('Mermaid render error:', err);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', renderMermaid);
+  } else {
+    renderMermaid();
+  }
 </script>
