@@ -28,9 +28,9 @@ sequenceDiagram
 
     rect rgb(255, 240, 240)
         Note over C,E: Uncalibrated Interviews & Blind Offers
-        C<-->E: [C5 ↔ E4] Unstructured "gotcha" interviews<br/>& untested candidate blind spots
+        C<<->>E: [C5 ↔ E4] Unstructured "gotcha" interviews<br/>& untested candidate blind spots
         E--xC: [E5 → C6] "Gut-feel" debriefs<br/>& weeks of radio silence
-        C<-->E: [C7 ↔ E6] Blind salary negotiation<br/>& chaotic Day-1 onboarding
+        C<<->>E: [C7 ↔ E6] Blind salary negotiation<br/>& chaotic Day-1 onboarding
     end
 ```
 
@@ -60,7 +60,7 @@ sequenceDiagram
         C->>CC: [C3] Application & Outreach<br/>🟢 UC-CN-06 Evidence-Backed .docx Resume<br/>🔴 UC-CN-09 Outreach & Referral Notes
         CC-->>E: Structured Evidence & Referral Signals
         E->>CC: [E3] Application Review & Screening<br/>🟢 UC-IP-01 Blind Resume Normalization<br/>🟢 UC-HM-04 Side-by-Side Candidate Ranking<br/>🔴 UC-IP-06 Review Structured Evidence Summary
-        C<-->E: [C4 ↔ E3] Calibrated Screen<br/>(Verified Work > Keywords)
+        C<<->>E: [C4 ↔ E3] Calibrated Screen<br/>(Verified Work > Keywords)
     end
 
     rect rgb(254, 252, 191)
@@ -70,7 +70,7 @@ sequenceDiagram
         and
             E->>CC: [E4] Core Assessments & Interviews<br/>🟢 UC-HM-05 4-Tier Interview Guide<br/>🟢 UC-IP-02/03/04 Gap Probes & 1–5 Rubric
         end
-        C<-->E: [C5 ↔ E4] Calibrated 4-Tier Interview
+        C<<->>E: [C5 ↔ E4] Calibrated 4-Tier Interview
         E->>CC: [E5] Debrief & Selection<br/>🔴 UC-IP-05 Audit Panelist Scores for Bias<br/>🔴 UC-HM-06 Synthesize Debrief & Hire Signal<br/>🔴 UC-HM-11 Constructive Feedback Digest
         CC-->>C: [C6] Constructive Rubric Digest<br/>🔴 UC-CN-08 Post-Interview Debrief
     end
@@ -79,14 +79,14 @@ sequenceDiagram
         Note over C,E: Phase 4: Offer, Negotiation & Post-Hire Continuity
         E->>CC: [E6] Offer Approval & Extension<br/>🔴 UC-HM-10 Candidate Closing & Role-Fit Brief
         C->>CC: [C7] Negotiation & Acceptance<br/>🔴 UC-CN-10 Benchmark Offer & Negotiation Brief
-        C<-->E: [C7 ↔ E6] Transparent Offer & Negotiation
+        C<<->>E: [C7 ↔ E6] Transparent Offer & Negotiation
         Note over C,E: Offer Accepted (Hired)
         par Shared Working Norms
             C->>CC: Post-Hire Candidate<br/>🟢 UC-IC-01 "How to Work With Me" Bio<br/>🟡 UC-IC-02 Ongoing Win & STAR Logging
         and
             E->>CC: Post-Hire Team<br/>🟢 UC-HM-08 "How to Work With Me" Charter<br/>🟢 UC-HM-07 Team Skill-Bottleneck Audit
         end
-        C<-->E: Frictionless Day-1 Working Norms
+        C<<->>E: Frictionless Day-1 Working Norms
     end
 ```
 
