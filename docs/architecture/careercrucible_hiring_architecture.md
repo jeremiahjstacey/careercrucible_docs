@@ -2,161 +2,110 @@
 
 # CareerCrucible Two-Sided Hiring Architecture
 
-## Candidate Workflow
+## TL;DR: Why This Matters
 
-1. **Preparation & Positioning.** Defining your target roles, setting non-negotiables (pay, location, schedule), and organizing your core history, skills, and project stories.
-2. **Sourcing & Discovery.** Identifying open roles on job boards, company career pages, and industry networks, while filtering out poor-fit or stale postings.
-3. **Application & Outreach.** Tailoring your resume, submitting formal applications, and sending targeted networking messages or requesting referrals.
-4. **Screening.** Completing initial recruiter phone screens, skills assessments, or one-way video interviews to verify basic fit and salary alignment.
-5. **Core Interviews.** Going through deep-dive rounds with the hiring manager, potential teammates, and cross-functional partners (behavioral questions, case studies, or technical exercises).
-6. **Final Vetting & Offer.** Completing final-round chats, background/reference checks, and receiving a formal verbal or written job offer.
-7. **Negotiation & Acceptance.** Reviewing total compensation (base pay, benefits, PTO, start date), negotiating terms, signing the offer letter, and wrapping up other active interviews.
+* **The Problem:** Candidates stuff keywords into a resume black hole; hiring teams drown in generic applications and run uncalibrated, "gut-feel" interviews.
+* **The Solution:** CareerCrucible acts as a **two-sided calibration engine**—aligning both sides around **verified outcomes** and **real day-to-day working norms** from job posting to Day-1 onboarding.
+* **The Format:** Zero-install, plain-text workflows you own—no SaaS lock-in, no fabricated buzzwords.
 
 ---
 
-## Employer Hiring Workflow
+## 1. The Problem: Hiring Without Calibration
 
-1. **Intake & Calibration.** The recruiter and hiring manager align on "must-have" vs. "nice-to-have" skills, finalize the job description, build an interview scorecard, and assign who on the team will interview for what.
-2. **Sourcing & Posting.** Publishing the role internally, posting to the company career site and external job boards, and reaching out to prospective candidates.
-3. **Application Review & Screening.** Filtering incoming resumes and conducting 20-to-30-minute recruiter phone screens to verify baseline qualifications, work authorization, and salary expectations.
-4. **Core Assessments & Interviews.** Conducting structured interviews with the hiring manager, peers, and cross-functional partners, often paired with technical tests, case studies, or work samples.
-5. **Debrief & Selection.** The hiring team meets to review interview scorecards, compare finalists, check for bias, and reach consensus on a top choice.
-6. **Offer Approval & Extension.** Securing final compensation sign-off, extending a verbal offer, negotiating terms if needed, and issuing the formal written offer letter.
-
----
-
-## Roadmap Status Legend
-
-To distinguish current capabilities from planned additions inside the diagrams below, each CareerCrucible step uses a **distinct border style**:
-
-| Roadmap Status | Border Style | Meaning |
-| :--- | :---: | :--- |
-| **Available** | **Solid thick border** (`2.5px`) | Prompt workflow and template rules are ready to use today. |
-| **In Progress** | **Dashed border** (`5 5`) | Core templates exist; dedicated step-by-step prompts are being refined. |
-| **Planned** | **Dotted border** (`2 4`) | Planned workflow identified to close end-to-end gaps; not yet built. |
-
----
-
-## CareerCrucible Value Injection Architecture
+Without a shared standard, every handoff creates friction, guesswork, and wasted time.
 
 ```mermaid
-flowchart LR
-    %% ==========================================
-    %% CANDIDATE TRACK & TOOL INJECTIONS
-    %% ==========================================
-    subgraph CandidateSide ["Candidate Side (Job Seeker & Post-Hire)"]
-        direction LR
-        C1["1. Preparation & Positioning"]
-        CC_Prep_A["UC-CN-01: Discover Target Roles<br/>UC-CN-05: Map STAR Stories to Competencies"]
-        CC_Prep_P["UC-CN-11: Translate Career-Pivot Experience"]
-        
-        C2["2. Sourcing & Discovery"]
-        CC_Eval_A["UC-CN-02: Company Culture Brief<br/>UC-CN-03: Two-Way Fit Scoring<br/>UC-CN-04: Skill-Gap Study Plan"]
-        
-        C3["3. Application & Outreach"]
-        CC_App_A["UC-CN-06: Evidence-Backed .docx Resume"]
-        CC_App_P["UC-CN-09: Evidence-Backed Outreach & Referral Notes"]
-        
-        C4["4. Screening"]
-        C5["5. Core Interviews"]
-        CC_Int_A["UC-CN-07: Gap-Targeted Interview Prep"]
-        CC_Int_P["UC-CN-08: Post-Interview Debrief & Feedback"]
-        
-        C6["6. Final Vetting & Offer"]
-        C7["7. Negotiation & Acceptance"]
-        CC_Offer_P["UC-CN-10: Benchmark Offer & Negotiation Brief"]
-        
-        CC_Post_A["UC-IC-01: Personal 'How to Work With Me' Bio"]
-        CC_Post_IP["UC-IC-02: Ongoing Win & STAR Logging"]
+sequenceDiagram
+    actor C as Candidate<br/>(7 Stages)
+    actor E as Employer<br/>(6 Stages)
 
-        C1 --- CC_Prep_A --- CC_Prep_P --> C2
-        C2 --- CC_Eval_A --> C3
-        C3 --- CC_App_A --- CC_App_P --> C4
-        C4 --> C5
-        C5 --- CC_Int_A --- CC_Int_P --> C6
-        C6 --> C7
-        C7 --- CC_Offer_P -. "Hired" .-> CC_Post_A --- CC_Post_IP
+    rect rgb(255, 240, 240)
+        Note over C,E: Prep, Discovery & Application Friction
+        E-->>C: [E1–E2] Publishes vague "unicorn" JD<br/>(role drift & hidden team norms)
+        C->>E: [C1–C3] Submits keyword-stuffed resume<br/>into the application black hole
+        E->>C: [E3 → C4] Filters out practical talent<br/>via surface keyword screens
     end
 
-    %% ==========================================
-    %% EMPLOYER TRACK & TOOL INJECTIONS
-    %% ==========================================
-    subgraph EmployerSide ["Employer Side (Hiring Manager & Panel)"]
-        direction LR
-        E1["1. Intake & Calibration"]
-        CC_Cal_A["UC-HM-01: Team Operating Profile<br/>UC-HM-02: Market Benchmark<br/>UC-HM-03: Role-Drift Audit<br/>UC-HM-12: Perception vs. Team Reality Brief"]
-        
-        E2["2. Sourcing & Posting"]
-        CC_PostJob_IP["UC-HM-09: Compile Realistic JD & Screen Questions"]
-        
-        E3["3. Application Review & Screening"]
-        CC_Screen_A["UC-IP-01: Blind Resume Normalization<br/>UC-HM-04: Side-by-Side Candidate Ranking"]
-        CC_Screen_P["UC-IP-06: Review Structured Evidence Summary"]
-        
-        E4["4. Core Assessments & Interviews"]
-        CC_Panel_A["UC-HM-05: 4-Tier Interview Guide<br/>UC-IP-02/03/04: Gap Probes & 1-5 Rubric"]
-        
-        E5["5. Debrief & Selection"]
-        CC_Debrief_P["UC-IP-05: Audit Panelist Scores for Bias<br/>UC-HM-06: Synthesize Debrief & Hire Signal<br/>UC-HM-11: Constructive Candidate Feedback Digest"]
-        
-        E6["6. Offer Approval & Extension"]
-        CC_Close_P["UC-HM-10: Candidate Closing & Role-Fit Brief"]
-        
-        CC_Team_A["UC-HM-08: 'How to Work With Me' Team Charter<br/>UC-HM-07: Team Skill-Bottleneck Audit"]
-
-        E1 --- CC_Cal_A --> E2
-        E2 --- CC_PostJob_IP --> E3
-        E3 --- CC_Screen_A --- CC_Screen_P --> E4
-        E4 --- CC_Panel_A --> E5
-        E5 --- CC_Debrief_P --> E6
-        E6 --- CC_Close_P -. "Hired" .-> CC_Team_A
+    rect rgb(255, 240, 240)
+        Note over C,E: Uncalibrated Interviews & Blind Offers
+        C<-->E: [C5 ↔ E4] Unstructured "gotcha" interviews<br/>& untested candidate blind spots
+        E--xC: [E5 → C6] "Gut-feel" debriefs<br/>& weeks of radio silence
+        C<-->E: [C7 ↔ E6] Blind salary negotiation<br/>& chaotic Day-1 onboarding
     end
-
-    %% ==========================================
-    %% CROSS-WORKFLOW CONVERSATION BRIDGES
-    %% ==========================================
-    CC_PostJob_IP -. "Calibrated JD Published" .-> C2
-    CC_App_A & CC_App_P -. "Structured Evidence & Referral" .-> CC_Screen_A & CC_Screen_P
-    E3 <--> |"Calibrated Screen"| C4
-    CC_Panel_A <--> |"Calibrated 4-Tier Interview"| CC_Int_A
-    CC_Debrief_P -. "Constructive Digest" .-> CC_Int_P
-    CC_Close_P <--> |"Offer & Negotiation"| CC_Offer_P
-    CC_Post_A <--> |"Shared Working Norms"| CC_Team_A
-
-    %% ==========================================
-    %% STYLING DEFINITIONS
-    %% ==========================================
-    classDef candidateNode fill:#e8f1fb,stroke:#2b6cb0,stroke-width:2px,color:#1a365d
-    classDef employerNode fill:#e6f4ea,stroke:#2f855a,stroke-width:2px,color:#1c4532
-    
-    %% Status-Specific Tool Styles
-    classDef toolAvailable fill:#fefcbf,stroke:#b7791f,stroke-width:2.5px,color:#744210,font-weight:bold
-    classDef toolInProgress fill:#feebc8,stroke:#dd6b20,stroke-width:2.5px,stroke-dasharray: 5 5,color:#7b341e,font-weight:bold
-    classDef toolPlanned fill:#fff5f5,stroke:#c53030,stroke-width:2px,stroke-dasharray: 2 4,color:#742a2a,font-weight:bold
-    
-    classDef candidateGroup fill:#f7fafc,stroke:#90cdf4,stroke-width:2px,color:#2b6cb0
-    classDef employerGroup fill:#f7fafc,stroke:#9ae6b4,stroke-width:2px,color:#2f855a
-
-    class C1,C2,C3,C4,C5,C6,C7 candidateNode
-    class E1,E2,E3,E4,E5,E6 employerNode
-    
-    class CC_Prep_A,CC_Eval_A,CC_App_A,CC_Int_A,CC_Post_A,CC_Cal_A,CC_Screen_A,CC_Panel_A,CC_Team_A toolAvailable
-    class CC_Post_IP,CC_PostJob_IP toolInProgress
-    class CC_Prep_P,CC_App_P,CC_Int_P,CC_Offer_P,CC_Screen_P,CC_Debrief_P,CC_Close_P toolPlanned
-    
-    class CandidateSide candidateGroup
-    class EmployerSide employerGroup
 ```
 
 ---
 
-## How CareerCrucible Clarifies & Accelerates the Conversation
+## 2. The Fix: CareerCrucible Value Injection
 
-* **Shared Two-Way Evaluation (`UC-CN-03` ↔ `UC-HM-04`):** Both sides evaluate fit using the exact same two dimensions—**verified results** and **day-to-day working style**—eliminating keyword-stuffing noise.
-* **Realistic Job Postings & Clear Proof (`UC-HM-09` & `UC-IP-06`):** Calibrated job descriptions and recruiter screen questions (`UC-HM-09`) ensure the job posting matches real team needs, while optional structured evidence summaries (`UC-IP-06`) prevent key details from getting lost in formatting.
-* **Symmetric Interview Calibration (`UC-CN-07` ↔ `UC-HM-05` / `UC-IP-03`):** Candidates prep specifically for their weak spots while the interview panel probes those exact gaps using a structured `1–5` rubric.
-* **Closed-Loop Feedback & Offer Alignment (`UC-HM-10`/`11` ↔ `UC-CN-08`/`10`):** Constructive rubric digests (`UC-HM-11`) inform post-interview retrospectives (`UC-CN-08`), while role-fit closing briefs (`UC-HM-10`) and market-grounded offer benchmarks (`UC-CN-10`) turn final negotiations into transparent conversations.
-* **Post-Hire Continuity (`UC-IC-01` ↔ `UC-HM-08`):** Once an offer is accepted, the same plain-text profiles bridge hiring into onboarding via matching *"How to Work With Me"* charters.
+Placing CareerCrucible in the middle injects specific, evidence-backed workflows across all **7 Candidate stages (`C1–C7`)** and **6 Employer stages (`E1–E6`)**:
+
+```mermaid
+sequenceDiagram
+    actor C as Candidate<br/>(C1–C7 & Post-Hire)
+    participant CC as CareerCrucible<br/>(Calibration Engine)
+    actor E as Employer<br/>(E1–E6 & Team)
+
+    rect rgb(230, 244, 234)
+        Note over C,E: Phase 1: Intake, Calibration & Positioning
+        E->>CC: [E1] Intake & Calibration<br/>🟢 UC-HM-01 Team Operating Profile<br/>🟢 UC-HM-02 Market Benchmark<br/>🟢 UC-HM-03 Role-Drift Audit<br/>🟢 UC-HM-12 Perception vs. Reality Brief
+        C->>CC: [C1] Preparation & Positioning<br/>🟢 UC-CN-01 Discover Target Roles<br/>🟢 UC-CN-05 Map STAR Stories<br/>🔴 UC-CN-11 Translate Career-Pivot Experience
+        E->>CC: [E2] Sourcing & Posting<br/>🟡 UC-HM-09 Compile Realistic JD & Screen Questions
+        CC-->>C: Calibrated, Honest JD Published
+    end
+
+    rect rgb(232, 241, 251)
+        Note over C,E: Phase 2: Discovery, Application & Screening
+        C->>CC: [C2] Sourcing & Discovery<br/>🟢 UC-CN-02 Company Culture Brief<br/>🟢 UC-CN-03 Two-Way Fit Scoring<br/>🟢 UC-CN-04 Skill-Gap Study Plan
+        C->>CC: [C3] Application & Outreach<br/>🟢 UC-CN-06 Evidence-Backed .docx Resume<br/>🔴 UC-CN-09 Outreach & Referral Notes
+        CC-->>E: Structured Evidence & Referral Signals
+        E->>CC: [E3] Application Review & Screening<br/>🟢 UC-IP-01 Blind Resume Normalization<br/>🟢 UC-HM-04 Side-by-Side Candidate Ranking<br/>🔴 UC-IP-06 Review Structured Evidence Summary
+        C<-->E: [C4 ↔ E3] Calibrated Screen<br/>(Verified Work > Keywords)
+    end
+
+    rect rgb(254, 252, 191)
+        Note over C,E: Phase 3: Core Interviews & Debrief
+        par Symmetric Prep & Rubric Design
+            C->>CC: [C5] Core Interview Prep<br/>🟢 UC-CN-07 Gap-Targeted Interview Prep
+        and
+            E->>CC: [E4] Core Assessments & Interviews<br/>🟢 UC-HM-05 4-Tier Interview Guide<br/>🟢 UC-IP-02/03/04 Gap Probes & 1–5 Rubric
+        end
+        C<-->E: [C5 ↔ E4] Calibrated 4-Tier Interview
+        E->>CC: [E5] Debrief & Selection<br/>🔴 UC-IP-05 Audit Panelist Scores for Bias<br/>🔴 UC-HM-06 Synthesize Debrief & Hire Signal<br/>🔴 UC-HM-11 Constructive Feedback Digest
+        CC-->>C: [C6] Constructive Rubric Digest<br/>🔴 UC-CN-08 Post-Interview Debrief
+    end
+
+    rect rgb(254, 235, 200)
+        Note over C,E: Phase 4: Offer, Negotiation & Post-Hire Continuity
+        E->>CC: [E6] Offer Approval & Extension<br/>🔴 UC-HM-10 Candidate Closing & Role-Fit Brief
+        C->>CC: [C7] Negotiation & Acceptance<br/>🔴 UC-CN-10 Benchmark Offer & Negotiation Brief
+        C<-->E: [C7 ↔ E6] Transparent Offer & Negotiation
+        Note over C,E: Offer Accepted (Hired)
+        par Shared Working Norms
+            C->>CC: Post-Hire Candidate<br/>🟢 UC-IC-01 "How to Work With Me" Bio<br/>🟡 UC-IC-02 Ongoing Win & STAR Logging
+        and
+            E->>CC: Post-Hire Team<br/>🟢 UC-HM-08 "How to Work With Me" Charter<br/>🟢 UC-HM-07 Team Skill-Bottleneck Audit
+        end
+        C<-->E: Frictionless Day-1 Working Norms
+    end
+```
+
+> **Status Key:**
+> * 🟢 **Available** — Prompt workflow and template rules are ready to use today.
+> * 🟡 **In Progress** — Core templates exist; dedicated prompts are being refined.
+> * 🔴 **Planned** — Planned workflow identified to close gaps; not yet built.
+
+---
+
+## How It Accelerates the Conversation (At a Glance)
+
+| Stage | Old Friction | CareerCrucible Fix | Key Workflows |
+| :--- | :--- | :--- | :--- |
+| **Role & Fit** | Vague "unicorn" JDs & keyword games | Scores **verified results** + **working style** on both sides | `UC-CN-03` ↔ `UC-HM-04` |
+| **Applications** | Resume black hole & AI buzzword bloat | Realistic JDs paired with structured, blind-reviewed proof | `UC-HM-09` & `UC-IP-06` |
+| **Interviews** | Unstructured "gotcha" questions | Candidates prep known gaps; panels probe with a `1–5` rubric | `UC-CN-07` ↔ `UC-HM-05` |
+| **Feedback & Offer** | Radio silence & blind negotiation | Constructive rubric digests & market-grounded offer briefs | `UC-HM-10/11` ↔ `UC-CN-08/10` |
+| **Day-1 Onboarding** | Starting expectations from scratch | Matching *"How to Work With Me"* personal & team charters | `UC-IC-01` ↔ `UC-HM-08` |
 
 ---
 
