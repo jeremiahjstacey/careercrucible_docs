@@ -1,62 +1,17 @@
-<!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    {% seo %}
-    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-    {% include head-custom.html %}
-    <style>
-      /* Break the Mermaid diagram out of the narrow 1012px container */
-      pre:has(code.language-mermaid) {
-        background: transparent;
-        border: none;
-        padding: 0;
-        width: 95vw;
-        max-width: 1800px;
-        margin-left: 50%;
-        transform: translateX(-50%);
-        overflow-x: auto;
-        text-align: center;
-      }
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  import elkLayouts from 'https://cdn.jsdelivr.net/npm/@mermaid-js/layout-elk@0/dist/mermaid-layout-elk.esm.min.mjs';
 
-      /* Ensure the SVG scales cleanly without shrinking text too small */
-      pre:has(code.language-mermaid) svg {
-        max-width: 100% !important;
-        height: auto !important;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      {% if site.title and site.title != page.title %}
-      <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
-      {% endif %}
-
-      {{ content }}
-
-      {% if site.github.private != true and site.github.license %}
-      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
-        This site is open source. {% github_edit_link "Improve this page" %}.
-      </div>
-      {% endif %}
-    </div>
-
-    <script type="module">
-      import mermaid from 'https://cdn.jsdelivr.net';
-      mermaid.initialize({
-        startOnLoad: false,
-        theme: 'default',
-        flowchart: {
-          useMaxWidth: false,
-          nodeSpacing: 40,
-          rankSpacing: 60
-        }
-      });
-      await mermaid.run({
-        querySelector: 'code.language-mermaid',
-      });
-    </script>
-  </body>
-</html>
+  mermaid.registerLayoutLoaders(elkLayouts);
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: 'default',
+    flowchart: {
+      defaultRenderer: 'elk',
+      useMaxWidth: false
+    }
+  });
+  await mermaid.run({
+    querySelector: 'code.language-mermaid',
+  });
+</script>
