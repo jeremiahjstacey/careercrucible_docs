@@ -40,6 +40,10 @@ To distinguish current capabilities from planned additions inside the diagrams b
 ## CareerCrucible Value Injection Architecture
 
 ```mermaid
+---
+config:
+  layout: elk
+---
 flowchart TD
     %% ==========================================
     %% CANDIDATE TRACK & TOOL INJECTIONS
