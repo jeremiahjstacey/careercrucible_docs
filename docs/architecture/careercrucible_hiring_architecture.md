@@ -40,7 +40,7 @@ To distinguish current capabilities from planned additions inside the diagrams b
 ## CareerCrucible Value Injection Architecture
 
 ```mermaid
-%%{init: {'flowchart': {'defaultRenderer': 'elk'}}}%%
+%%{init: {'flowchart': {'defaultRenderer': 'elk', 'rankSpacing': 80, 'nodeSpacing': 50, 'diagramPadding': 20}}}%%
 flowchart LR
     %% ==========================================
     %% CANDIDATE TRACK & TOOL INJECTIONS

@@ -15,3 +15,21 @@
     querySelector: 'code.language-mermaid',
   });
 </script>
+<style>
+  pre:has(code.language-mermaid) {
+    background: transparent;
+    border: none;
+    padding: 0;
+    width: 95vw;
+    max-width: 1600px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    overflow-x: auto;
+    text-align: center;
+  }
+
+  pre:has(code.language-mermaid) svg {
+    max-width: none !important;
+    height: auto !important;
+  }
+</style>
