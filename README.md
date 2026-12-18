@@ -16,26 +16,22 @@
 You don't need to install anything or learn a new tool to test **CareerCrucible**. Open **ChatGPT, Claude, or Gemini**, expand the track that fits you below, and paste the prompt alongside your own text:
 
 <details>
-<summary><strong>For Job Seekers & Career Changers — Run an Honest Dual-Axis Fit Audit</strong></summary>
+<summary><strong>For Job Seekers & Career Changers — Run a Decision-First Job Fit Audit</strong></summary>
 
 Copy this prompt into your AI chat and paste **your current resume** + **a target job description** right below it:
 
 ```text
-Act as a calibrated career and hiring evaluator using strict Evidence-Over-Keywords rules.
-Do not invent metrics, pad titles, or give me an inflated match score.
+Act as a strict, evidence-only career calibration coach. Compare my resume against the target job description below—do not invent metrics, pad titles, or give me an inflated match score.
 
-Compare my resume against the job description below and give me:
-1. A Dual-Axis Fit Score (0–100% Domain/Technical Fit vs. 0–100% Work-Style Fit).
-2. Verified Strengths: My top 3 proven outcomes that directly match their core needs.
-3. Unverified Claims & Gaps: Buzzwords on my resume lacking concrete proof, plus real gaps against the JD.
-4. Curveball Interview Questions: 3 tough questions an interviewer will ask based on those gaps—and how to answer them honestly.
-5. A 2-Week Free Study & Proof Plan to close my #1 missing skill.
+1. Start with a Company / Role Overview (location, pay, scope, and a 1-line Workplace Sentiment rating: Good, Neutral, Bad, or N/A).
+2. Under "What to Weigh Before Applying", show my Skill Fit % (with a 1-line receipt of verified matches vs. gaps) and Culture Fit (N/A without narrative), followed by the top 2–3 trade-offs or gaps to address based ONLY on concrete outcomes.
+3. Provide a requirement-by-requirement fit table, 3 likely interview curveballs, and a 2-week free study & proof plan for my #1 missing skill.
 ```
 
 </details>
 
 <details>
-<summary><strong>For Hiring Managers & Interview Panels — Run a Blind Evidence Screen</strong></summary>
+<summary><strong>For Hiring Managers & Interview Panels — Run a Decision-First Blind Evidence Screen</strong></summary>
 
 Copy this prompt into your AI chat and paste **your rough role notes / JD** + **2–3 candidate resumes** right below it:
 
@@ -44,8 +40,8 @@ Act as a calibrated hiring-panel facilitator using strict Blind Evidence Screeni
 Strip out names, schools, employers, and demographic cues before evaluating.
 
 Compare the candidates against the role requirements below and give me:
-1. A 1–5 Behavioral Rubric anchored to concrete outcomes (separating true Day-1 Must-Haves from learnable Nice-to-Haves).
-2. Anonymized Candidate Scorecards (Candidate A, B, C) citing verified metrics vs. unverified resume buzzwords.
+1. An Anonymized Candidate Overview and non-directive "What to Weigh Before Advancing" scorecard (Skill Execution Fit % with a 1-line proof receipt, Operating-Style Fit, and top 2–3 claims needing probe) for each candidate (Candidate A, B, C).
+2. A 1–5 Behavioral Rubric anchored to concrete outcomes (separating true Day-1 Must-Haves from learnable Nice-to-Haves).
 3. Targeted Follow-Up Probes: 2 specific verification questions per candidate to test their biggest unverified claim in the interview.
 ```
 
@@ -56,8 +52,8 @@ Compare the candidates against the role requirements below and give me:
 ## Why CareerCrucible Stands Out
 
 * **Zero AI Resume Fluff:** Enforces strict *Evidence-Over-Keywords* guardrails—keeping every resume bullet under 28 words, rejecting fabricated metrics, and separating proven outcomes from buzzwords.
-* **Build Once, Reuse Across Your Entire Career:** Store your verified achievements, STAR stories, and work-style preferences in portable plain-text files you own forever—no proprietary SaaS lock-in or subscription fees.
-* **Two-Sided Calibration (Candidates + Hiring Teams):** Candidates get honest fit audits and gap-targeted interview prep; hiring teams get blind resume screening, calibrated `1–5` rubrics, and structured reference-check guides.
+* **100% Local-First Privacy:** Your plain-text profile files stay completely on your local device with zero central servers, SaaS lock-in, or subscription fees.
+* **Two-Sided Calibration (Candidates + Hiring Teams):** Candidates get decision-first fit audits and gap-targeted interview prep; hiring teams get blind resume screening, calibrated `1–5` rubrics, and structured reference-check guides.
 * **Goes Far Beyond Job Hunting:** Reuse the exact same profile modules after you get hired to generate Day-1 *"How to Work With Me"* charters, 30–60–90 day onboarding plans, single-point-of-failure team skill audits, and promotion packets.
 * **Works Anywhere—Even Offline:** Runs in any web chat (ChatGPT, Claude, Gemini), agentic coding CLI, or 100% air-gapped local LLM (`Ollama` / `LM Studio`) for sensitive enterprise HR data.
 
@@ -79,8 +75,8 @@ Compare the candidates against the role requirements below and give me:
 
 ## How It Works Under the Hood
 
-1. **Modular Plain-Text Career Profiles:** Separates your core resume facts (*Structured Experience Profile*), behavioral proof (*Behavioral Proof & STAR Module*), and communication preferences (*Work-Style & Narratives Module*) so you only share what each workflow needs.
-2. **Two-Sided Calibration Engine:** Evaluates both candidates and teams across two independent axes—**Domain/Technical Fit** and **Work-Style Fit**—to prevent false-positive hires and wish-list job postings.
+1. **Modular Plain-Text Career Profiles:** Separates your core resume facts (*Core Resume Profile*), behavioral proof (*Behavioral Proof & STAR Module*), and communication preferences (*Work-Style & Narratives Module*) so you only share what each workflow needs.
+2. **Two-Sided Calibration Engine:** Evaluates both candidates and teams across two independent axes—**Skill Fit** and **Culture / Operating-Style Fit**—to prevent false-positive hires and wish-list job postings.
 3. **Human-in-the-Loop Governance:** Every generated resume, rubric, or promotion packet is auditable plain text or clean ATS-safe Word formatting—never a black-box score.
 
 ---
@@ -89,4 +85,4 @@ Compare the candidates against the role requirements below and give me:
 
 © 2026 Jeremiah Stacey. All rights reserved.
 
-This repository currently has no open-source license. You may view and fork this repository on GitHub under GitHub's Terms of Service, but you may not copy, modify, distribute, or use this content for commercial or derivative purposes without explicit written permission. See the [repository](https://github.com/jstacey77/careercrucible) for updates.
+This repository currently has no open-source license. You may view and fork this repository on GitHub under GitHub's Terms of Service, but you may not copy, modify, distribute, or use this content for commercial or derivative purposes without explicit written permission. See the [repository](https://github.com) for updates.
