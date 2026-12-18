@@ -1,7 +1,7 @@
 # Walkthrough: Military-to-Civilian Transition (Carlos Mendez)
 
 > **Scenario:** A transitioning U.S. Air Force Logistics & Operations Superintendent (E-7 / Master Sergeant) translating 12 years of military supply-chain, readiness, and team leadership experience into a civilian **Regional Supply Chain & Operations Manager** role—without military jargon, inflated corporate titles, or OPSEC leaks.
-> **Workflows Demonstrated:** Civilian Translation Intake • Title Integrity & OPSEC Guardrails • Dual-Axis Job Fit Scoring • Gap-Targeted Interview Prep
+> **Workflows Demonstrated:** Civilian Translation Intake • Title Integrity & OPSEC Guardrails • Decision-First Job Fit Audit • Gap-Targeted Interview Prep
 
 ---
 
@@ -35,21 +35,26 @@ When Carlos loads his raw military resume into CareerCrucible, four critical gua
 
 1. **Unclassified & OPSEC Framing Guardrail:** Strips `Top Secret clearance` from the resume header by default (unless explicitly requested for a cleared defense role) and removes specific operational deployment names (*Operation Inherent Resolve*) and military acronyms (`LRS`, `UDM`, `WRM`, `Wing ORI`, `NCOIC`) in favor of unclassified civilian logistics terminology.
 2. **Title Integrity Guardrail:** Preserves his accurate military rank/billet (*Logistics Readiness Superintendent / Flight Chief (E-7), U.S. Air Force*) while pairing it with clear civilian functional scope (*"Operating in a Regional Operations & Supply Chain Manager capacity"*) so background checks match 100% without confusing civilian HR screeners.
-3. **Evidence-Over-Keywords Check:**
+3. **Evidence-Over-Keywords & Collaborative Clarification:**
    * **Verified High-Impact Metrics:** Supervising **38 personnel**, managing **\$14M in inventory/equipment accountability** with zero audit loss, and maintaining **99.4% readiness compliance** across 450+ staff are concrete, high-weight civilian management proof points.
-   * **Unquantified Win Flagged:** *"Cut overdue supply requests way down"* is flagged for scale clarification rather than letting the AI guess a percentage.
+   * **Unquantified Win Clarified Collaboratively:** Rather than guessing a percentage for *"cut overdue supply requests way down,"* CareerCrucible asks one warm, focused clarifying question to capture the real before-and-after impact (or keeps it accurately scoped without fabricated numbers).
 4. **Civilian Gap Calibration (`Acknowledge → Ground → Calibrate`):** Flags two real civilian transition gaps upfront: (a) lack of commercial **ERP/WMS software** names (`SAP`, `Oracle NetSuite`, `Manhattan WMS`) versus military logistics systems, and (b) commercial **P&L / freight cost optimization** (military budgets prioritize readiness over profit margin).
 
 ---
 
-## 3. Dual-Axis Job Fit Evaluation (Target: Regional Distribution & Operations Manager)
+## 3. Decision-First Job Fit Evaluation (Target: Regional Distribution & Operations Manager)
 
-* **Mandatory Eligibility Gates:**
-  * **Experience (`7+ years operations & team leadership`):** **Pass** — 12 years of progressive operations and supply-chain leadership (supervising 38 staff).
-  * **Education (`Bachelor's degree preferred`):** **Verify / Equivalent** — Holds an A.A.S. in Logistics plus 12 years of progressive leadership; meets "or equivalent experience" standards.
-* **Domain & Technical Fit:** **81%** *(Exceptional inventory accuracy, 38-person supervision, audit compliance, and multi-modal scheduling; gaps in commercial ERP/WMS tools and commercial freight P&L).*
-* **Work-Style & Culture Alignment:** **87%** *(High accountability, calm crisis execution, cross-functional coordination, and team mentorship).*
-* **Composite Match Rating:** **83% — Strong Candidate (Translate Jargon + Bridge Commercial ERP/P&L)**
+### **Company / Role Overview**
+* **Location & Scope:** Midwest Regional Hub (Hybrid / On-Site) | Oversees multi-site warehouse operations, fleet scheduling, inventory accuracy, and a 30–50 person distribution team.
+* **Workplace Sentiment:** **Good** *(Operations leads cite strong safety standards, steady volume, and supportive regional leadership, alongside fast peak-season shipping deadlines.)*
+
+### **What to Weigh Before Applying**
+* **Skill Fit:** `~81%` *(4 of 5 core operational requirements verified; 2 commercial transition gaps in ERP/WMS software and freight P&L)*
+* **Culture Fit:** `~87%` *(4 of 4 team operating norms aligned — high accountability, calm crisis execution, and cross-functional mentorship)*
+
+**Your 12 years of leading 38 personnel, maintaining zero-loss accountability across \$14M in inventory, and achieving 99.4% audit readiness directly satisfy the core operational demands—including the "Bachelor's degree or equivalent experience" gate.** If you pursue this role, focus your resume and interviews on bridging two commercial gaps:
+* **Commercial ERP/WMS Tooling:** Translating your military supply-system mastery to commercial platforms (`SAP`, `NetSuite`, `Manhattan WMS`).
+* **Commercial Freight P&L:** Framing your zero-shrinkage inventory control and duplicate-order elimination around cost-per-unit efficiency.
 
 ---
 

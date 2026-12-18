@@ -29,21 +29,25 @@ Before generating external resumes or internal promotion materials, CareerCrucib
    * **Functional Scope Explicitly Distinguished:** Framed clearly as *"Systems & Operations Analyst II (Operating in a Cross-Team Data Architecture & Analyst Lead capacity)"* so both internal HR and external recruiters see the true scope honestly.
 2. **Scope Evolution Delta Audit (Original JD vs. Verified Reality):**
    * Separates **Baseline Duties Mastered** (tier-2 tickets, SQL reporting) from **Net-New Next-Level Scope** (4-team pipeline architecture, $340K duplicate billing prevention, 5-analyst onboarding, sprint risk scoping).
-3. **Evidence-Over-Keywords Check:**
-   * Anchors every next-level ladder claim directly to quantified metrics (`$340K` saved, `4` teams supported, `5` analysts mentored) rather than subjective adjectives (*"hardworking," "go-to person"*).
+3. **Evidence-Over-Keywords & Collaborative Clarification:**
+   * Anchors every next-level ladder claim directly to quantified metrics (`$340K` saved, `4` teams supported, `5` analysts mentored) rather than subjective adjectives (*"hardworking," "go-to person"*), while clarifying any unquantified onboarding gains collaboratively before finalizing the packet.
 
 ---
 
-## 3. Output A: Internal Scope Evolution & Re-Leveling Brief (For Manager / HR)
+## 3. Output A: Decision-First Internal Scope Evolution & Re-Leveling Brief
 
 > ### Scope Evolution & Next-Level Alignment Brief — Samir Patel
-> **Current Official Role:** Systems & Operations Analyst II  
-> **Target Level:** Senior Operations & Data Lead  
 >
-> #### 1. Executive Summary
-> Over the past 24 months, my day-to-day responsibilities have expanded beyond single-team SQL reporting and tier-2 ticket support into cross-team data pipeline ownership, financial risk prevention, and analyst mentorship across four product squads.
+> #### 1. Role & Leveling Overview
+> * **Current Official Role:** Systems & Operations Analyst II *(Original 2022 scope: single-team SQL reporting & tier-2 data tickets)*
+> * **Target Level:** Senior Operations & Data Lead *(Multi-squad architecture, quantified cost/risk reduction, peer mentorship & sprint risk alignment)*
 >
-> #### 2. Next-Level Career Ladder Evidence Matrix
+> #### 2. What to Weigh Before Submitting (`Promotion Readiness: ~90%`)
+> * **Rubric Receipt:** *4 of 4 next-level rubric criteria verified; 1 minor stretch area to confirm around formal executive quarterly readouts.*
+>
+> **Over the past 24 months, your day-to-day execution has expanded well beyond single-team SQL reporting into cross-squad data pipeline ownership, $340K in verified financial risk prevention, and 5-analyst mentorship.** Before submitting for formal HR re-leveling, confirm with your manager whether they want a 90-day executive readout or vendor-negotiation milestone attached to round out the packet.
+>
+> #### 3. Rubric-by-Rubric Evidence Matrix
 >
 > | Next-Level Rubric Criterion | Verified Evidence & Measurable Impact | Status |
 > | :--- | :--- | :---: |
@@ -52,7 +56,7 @@ Before generating external resumes or internal promotion materials, CareerCrucib
 > | **Force Multiplication & Mentorship** | Created the team's onboarding playbook and personally mentored **5 newly hired analysts**, cutting ramp-up friction. | **Met** |
 > | **Strategic Scope & Risk Alignment** | Partner directly with Product Managers during sprint planning across **4 squads** to surface data dependencies and technical risks early. | **Met** |
 >
-> #### 3. Calibration Discussion Topics
+> #### 4. Calibration Discussion Topics
 > * **Re-Leveling / Promotion Path:** Which formal promotion cycle or job-family re-evaluation aligns best with this cross-team scope?
 > * **Remaining Stretch Gap:** Are there any specific next-level competencies (such as formal vendor contract negotiation or executive quarterly readouts) you would like me to demonstrate over the next 90 days?
 

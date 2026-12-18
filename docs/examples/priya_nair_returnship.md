@@ -1,7 +1,7 @@
 # Walkthrough: Career Returnship & Caregiving Gap (Priya Nair)
 
-> **Track:** Candidate Track (`UC-CN-03`, `UC-CN-05`, `UC-CN-06`, `UC-CN-07`)  
-> **Profile Type:** Experienced Financial Operations Analyst returning after a 4-year family caregiving break  
+> **Scenario:** Experienced Financial Operations Analyst returning after a 4-year family caregiving break  
+> **Demonstrated Capabilities:** Returnship Timeline & Volunteer Integration • Recency-Aware Skill Calibration • Decision-First Job Fit Audit • Gap-Targeted Interview Prep  
 > **Core Challenge:** Re-entering the workforce after a multi-year employment gap without hiding dates, letting unpaid community leadership go uncounted, or overstating recency on tools used prior to the break.
 
 ---
@@ -24,17 +24,24 @@ Instead of hiding the 2022–2026 employment gap with vague year-only dates or i
 2. **Recency-Aware Skill Calibration:**
    * **Active / Current Core Mastery:** Monthly Variance Reporting, Budget Reconciliation, QuickBooks Online, and Excel Power Query (actively used in 2025–2026).
    * **Legacy / Needs Refresher:** Tableau and SQL (last used in production in 2022; currently in active refresher study)—included only when matched to the target job description rather than claimed as daily mastery.
-3. **Unverified Keyword Flag:**
-   * Flagged *"financial modeling"* in her summary as needing a concrete example from her Heartland Mutual work before listing it as a core strength.
+3. **Sequential Collaborative Clarification:**
+   * Asked a warm, focused clarifying question about *"financial modeling"* in her summary to check whether she had a concrete forecasting example from Heartland Mutual before listing it as a core strength.
 
 ---
 
-## 3. Honest Dual-Axis Fit Check (Target: *Senior Financial Operations Analyst*)
+## 3. Decision-First Job Fit Audit (Target: *Senior Financial Operations Analyst*)
 
-* **Mandatory Eligibility Gates:** **Pass** (B.S. in Finance + 6 years of full-time financial operations experience).
-* **Technical / Domain Fit:** **81%** *(Strong core variance analysis, budgeting, and Excel skills; 4-year gap since daily enterprise SQL/Tableau production use).*
-* **Work-Style / Cultural Alignment:** **90%** *(Demonstrated financial stewardship, process modernization during her volunteer tenure, and transparent communication).*
-* **Overall Composite Rating:** **84% — Strong Contender (Address Recency Upfront)**
+### **Company / Role Overview**
+* **Location & Scope:** Midwest Financial Services (Hybrid) | Owns departmental variance analysis, monthly close reconciliation, operating expense forecasting, and SQL/BI reporting across business units.
+* **Workplace Sentiment:** **Good** *(Finance team members highlight supportive leadership, structured returnship onboarding, and predictable close calendars.)*
+
+### **What to Weigh Before Applying**
+* **Skill Fit:** `~81%` *(4 of 5 core financial operations requirements verified; 1 recency gap since daily enterprise SQL/Tableau production use in 2022)*
+* **Culture Fit:** `~90%` *(4 of 4 team operating norms aligned — demonstrated financial stewardship, process modernization during volunteer tenure, and transparent communication)*
+
+**Your B.S. in Finance, 6 years of full-time variance analysis at Heartland Mutual, and active $180K budget stewardship as Volunteer Treasurer satisfy all core role prerequisites.** If you pursue this role, focus your resume and interviews on two areas:
+* **Demonstrating Current Technical Recency:** Highlighting your 2025–2026 Excel Power Query and SQL refresher work alongside your QuickBooks Online automation.
+* **Framing Your Break Confidently:** Presenting your 4-year caregiving pause transparently alongside continuous community financial leadership.
 
 ---
 

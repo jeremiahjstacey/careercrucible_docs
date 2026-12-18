@@ -3,7 +3,7 @@
 # Walkthrough: Experience-Over-Credentials (No Degree / Equivalent Track)
 
 > **Scenario:** An experienced, self-taught systems and cloud operations specialist with **no college degree** applying for a senior role that lists *"Bachelor's degree in Computer Science or equivalent practical experience"* as a mandatory qualification.  
-> **Tracks Demonstrated:** Candidate Track (Mandatory Gate Verification, Experience-Over-Credentials Mapping, Honest Fit Scoring & Interview Bridge Coaching).
+> **Tracks Demonstrated:** Candidate Track (Mandatory Gate Verification, Experience-Over-Credentials Mapping, Decision-First Job Fit Audit & Interview Bridge Coaching).
 
 ---
 
@@ -25,21 +25,26 @@
 Before generating any application materials, CareerCrucible audits Devon's raw history against strict evidence and integrity rules:
 
 * **Mandatory Gate Separation (`Pass` via Equivalent Experience):** CareerCrucible separates hard prerequisites from scored skills. Because the target posting allows *"Bachelor's degree or equivalent practical experience,"* Devon's **8 years of progressive production infrastructure ownership** plus two active industry certifications (`AWS Solutions Architect` and `CompTIA Linux+`) satisfy the eligibility gate—without inventing academic credentials or apologizing for not having a degree.
-* **Evidence-Over-Keywords Check:**
+* **Evidence-Over-Keywords & Collaborative Clarification:**
   * *Verified Strengths:* Linux administration, AWS infrastructure, Terraform/Ansible automation, incident response, and junior admin mentoring are all backed by concrete multi-year production roles.
-  * *Flagged for Clarification:* Devon mentions *"keeping environments online"* and *"automated server provisioning,"* but hasn't included specific uptime SLAs, fleet size, or deployment time reductions. CareerCrucible prompts Devon for real numbers rather than guessing percentages.
+  * *Clarified Collaboratively:* Devon mentions *"keeping environments online"* and *"automated server provisioning,"* without specific uptime SLAs, fleet size, or deployment time reductions. CareerCrucible asks warm, focused clarifying questions one item at a time to capture real production numbers rather than guessing percentages.
 * **Title Integrity Preserved:** Keeps formal titles (`Senior Systems Administrator`, `Systems & Network Technician`) accurate while framing their cross-team infrastructure ownership clearly.
 
 ---
 
-## 3. Dual-Axis Job Fit Score (Target: Senior Infrastructure Engineer)
+## 3. Decision-First Job Fit Evaluation (Target: Senior Infrastructure Engineer)
 
-| Dimension | Score | Evidence-Grounded Assessment |
-| :--- | :---: | :--- |
-| **Mandatory Eligibility Gate** | **Pass (Equivalent)** | Meets *"Bachelor's or equivalent experience"* via 8 years of progressive systems engineering and active AWS/Linux+ credentials. |
-| **Technical & Domain Fit** | **84%** | Strong production match on Linux, AWS, Terraform, Ansible, and patching automation; minor gaps in Kubernetes orchestration and formal cost-optimization metrics. |
-| **Work-Style & Culture Fit** | **90%** | High ownership, blameless post-mortem leadership, and hands-on peer mentoring align strongly with senior infrastructure norms. |
-| **Composite Match Rating** | **86%** | **Strong Candidate** — Competes directly with degree-holding applicants when framed around quantified production scale. |
+### **Company / Role Overview**
+* **Location & Scope:** Remote (US) | Owns production Linux/AWS reliability, Infrastructure-as-Code automation, incident post-mortems, and junior engineer mentorship for a high-throughput B2B platform.
+* **Workplace Sentiment:** **Good** *(Infrastructure engineers highlight strong blameless post-mortem culture, pragmatic architecture decisions, and low on-call burnout, alongside fast release cycles.)*
+
+### **What to Weigh Before Applying**
+* **Skill Fit:** `~84%` *(5 of 6 core infrastructure requirements verified; 1 minor gap in production Kubernetes orchestration and formal FinOps metrics)*
+* **Culture Fit:** `~90%` *(4 of 4 team operating norms aligned — high production ownership, blameless incident leadership, and hands-on peer mentoring)*
+
+**Your 8 years of progressive systems engineering plus active AWS Solutions Architect and CompTIA Linux+ credentials cleanly satisfy the *"Bachelor's degree or equivalent practical experience"* gate and match the core day-to-day infrastructure work.** If you pursue this role, focus your resume and interviews on two areas:
+* **Quantifying Production Scale:** Highlighting exact server fleet counts, uptime targets, or provisioning time saved once verified from your work history.
+* **Bridging Container Orchestration:** Framing your existing Docker and Terraform automation experience alongside any Kubernetes exposure without overstating ownership.
 
 ---
 

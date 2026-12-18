@@ -2,7 +2,7 @@
 
 # Walkthrough: Elena Vance *(Non-Tech Healthcare Operations)*
 
-**Tracks Demonstrated:** Candidate Track (Intake, Fit Scoring, Upskilling, Resume/Cover Letter, Interview Prep) → Hiring Panel Track (Blind Normalization & Ranking) → Post-Hire Growth (*"How to Work With Me"* Onboarding)  
+**Tracks Demonstrated:** Candidate Track (Intake, Decision-First Fit Audit, Upskilling, Resume/Cover Letter, Interview Prep) → Hiring Panel Track (Blind Normalization & Ranking) → Post-Hire Growth (*"How to Work With Me"* Onboarding)  
 **Domain:** Outpatient Healthcare Operations *(Zero coding or IT background)*
 
 ---
@@ -38,23 +38,31 @@ Elena has 9 years of outpatient clinic and retail supervisory experience. Like m
 
 ---
 
-## Stage 2: Guardrail Intake & Self-Audit
-Instead of blindly rewriting her bullets with corporate fluff, CareerCrucible extracts verified facts into a structured plain-text profile and flags credibility risks upfront:
+## Stage 2: Guardrail Intake & Collaborative Clarification
+Instead of blindly rewriting her bullets with corporate fluff, CareerCrucible extracts verified facts into a structured plain-text profile and clarifies potential credibility traps collaboratively:
 
-* **Unverified "Budgeting" Claim Caught:** Her summary claimed *"budgeting,"* but her work history only supported **supply ordering and monthly petty cash**. CareerCrucible held back full departmental budgeting from her top verified skills so she wouldn't be caught off-guard in a Manager interview.
+* **Sequential Collaborative Clarification on "Budgeting":** Her summary claimed *"budgeting,"* while her work history showed supply ordering and monthly petty cash. CareerCrucible asks a warm, focused clarifying question—explaining that without departmental budget ownership, it will take *"budgeting"* off her active resume for now and track full P&L variance analysis in her growth plan so she isn't caught off-guard in a Manager interview.
 * **Expired CHAA License Flagged:** Marked `expired (2023)` so it is omitted from active credentials on tailored resumes rather than misrepresented.
 * **Title Integrity Preserved:** Maintained her official title (*Lead Patient Access Coordinator*) while distinguishing her acting leadership scope (*Front-Desk Operations & Workflow Lead*).
 * **Plain-English Refinement Without Fabrication:** Converted *"things flow a lot better now"* into crisp operational language (*"eliminating recurring 9:30 AM waiting room bottlenecks across an 11-provider clinic"*) without inventing fake percentages.
 
 ---
 
-## Stage 3: Honest Dual-Axis Fit Scoring & Free Upskilling Plan
+## Stage 3: Decision-First Job Fit Audit & Free Upskilling Plan
 Elena evaluates herself against a **Clinic Operations Manager** posting requiring 5+ years of clinic leadership, workflow optimization, active CHAA certification (preferred), and ownership of a **$1.2M departmental budget**.
 
-### Fit Evaluation Output (`Acknowledge → Ground → Calibrate`)
-* **Technical / Domain Fit:** **76%** *(Strong frontline patient access, scheduling, inspection readiness, and denial resolution; clear gaps in $1.2M departmental budgeting, formal HR performance evaluations, and unverified EHR software names).*
-* **Work-Style / Cultural Alignment:** **88%** *(High ownership, hands-on bottleneck fixing, calm patient de-escalation, and cross-functional billing collaboration match a fast-paced outpatient clinic).*
-* **Composite Recommendation:** **80% — Strong Stretch Candidate (Proceed with Targeted Prep)**
+### Company / Role Overview
+* **Location & Scope:** Lincoln, NE (On-Site) | Oversees daily outpatient clinic operations, front-office staffing, scheduling throughput, regulatory compliance, and a **$1.2M departmental operating budget**.
+* **Workplace Sentiment:** **Good** *(Clinic staff highlight supportive physicians, strong patient-care standards, and predictable daytime hours, alongside high Monday morning check-in volume.)*
+
+### What to Weigh Before Applying
+* **Skill Fit:** `~76%` *(4 of 6 core clinic operations requirements verified; 2 gaps in $1.2M departmental budgeting and formal HR performance reviews)*
+* **Culture Fit:** `~88%` *(4 of 4 team operating norms aligned — hands-on bottleneck fixing, calm patient de-escalation, and cross-functional billing teamwork)*
+
+**Your 9 years of outpatient coordination, 11-provider patient flow redesign, and zero-finding state inspection readiness match the core day-to-day clinic leadership demands.** If you pursue this role, here are the three biggest areas to address in your application and interviews:
+* **Departmental Budget Ownership:** Stepping up from supply ordering and petty cash to managing a **$1.2M departmental budget**.
+* **Formal HR Performance Reviews:** Translating informal staff training and shift coverage into structured supervision across 12+ associates.
+* **CHAA Renewal & EHR Clarity:** Completing your NAHAM recertification and naming your specific EHR platform experience.
 
 ### Prioritized Free Upskilling Roadmap
 1. **Healthcare Operational Budgeting & Variance Analysis (Highest Leverage):** Audited free university healthcare accounting/finance modules and built a sample $1.2M clinic variance workbook in Excel to demonstrate financial readiness.
@@ -86,12 +94,11 @@ On the employer side, the hiring panel runs incoming applicants through **Blind 
 
 | Blind ID | Verified Evidence (Proven Outcomes) | Unverified Buzzwords (Gaps / Claims) | Panel Outcome |
 | :--- | :--- | :--- | :--- |
-| **Candidate #103** *(Hospital Insider)* | Managed **$1.8M budget variance**, **16 staff reviews**, and Epic workflows. | Accustomed to large hospital bureaucracy; limited turnaround agility. | **#1 — Advance** *(Probe hands-on clinic agility)* |
-| **Candidate #101** *(Elena Vance)* | Proven **11-provider flow redesign**, **zero-finding state inspection**, **12-person supervision**. | No $1.2M budget sign-off or formal HR evaluation authority yet. | **#2 — Advance** *(Probe budget & HR step-up)* |
-| **Candidate #102** *(Buzzword Artist)* | Supported clinic scheduling workflows. | *"Spearheaded strategic P&L optimization," "Expert in Lean Six Sigma"* (zero metrics). | **#3 — Do Not Advance** *(Fails Evidence-Over-Keywords)* |
+| **Candidate C** *(Hospital Insider)* | Managed **$1.8M budget variance**, **16 staff reviews**, and Epic workflows. | Accustomed to large hospital bureaucracy; limited turnaround agility. | **#1 — Advance** *(Probe hands-on clinic agility)* |
+| **Candidate A** *(Elena Vance)* | Proven **11-provider flow redesign**, **zero-finding state inspection**, **12-person supervision**. | No $1.2M budget sign-off or formal HR evaluation authority yet. | **#2 — Advance** *(Probe budget & HR step-up)* |
+| **Candidate B** *(Buzzword Artist)* | Supported clinic scheduling workflows. | *"Spearheaded strategic P&L optimization," "Expert in Lean Six Sigma"* (zero metrics). | **#3 — Do Not Advance** *(Fails Evidence-Over-Keywords)* |
 
 ---
-
 ## Stage 6: Post-Hire Day-1 Onboarding Charter
 After receiving the offer, Elena reuses the exact same plain-text profile to share a Day-1 collaboration guide with her 14 providers and 10 front-office teammates:
 

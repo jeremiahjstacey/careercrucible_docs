@@ -1,6 +1,8 @@
+<div align="right"><small>© 2026 Jeremiah Stacey. All rights reserved.</small></div>
+
 # Case Study: Early-Career / Student Applicant Walkthrough
 
-**Track:** Candidate Track (`Student / Entry-Level Entry Bridge`)  
+**Track:** Candidate Track (`Student / Entry-Level Bridge`)  
 **Profile:** Marcus Chen — Graduating Computer Science Senior  
 **Target Role:** Junior Software Engineer / Associate Backend Developer  
 **Core Challenge:** Translating academic labs, a senior capstone project, and student-club leadership into verified capability proof without full-time corporate work history or inflated claims.
@@ -24,29 +26,37 @@ Marcus had no full-time industry internships and handed CareerCrucible a typical
 
 ## 2. How CareerCrucible Audited & Translated the Input
 
-Instead of letting an AI pad his resume with buzzwords or invent enterprise scale, CareerCrucible applied its **Student Translation & Evidence-Over-Keywords** guardrails:
+Instead of letting an AI pad his resume with buzzwords or invent enterprise scale, CareerCrucible applied its **Student Impartiality Reassurance & Evidence-Over-Keywords** guardrails:
 
-1. **Separated Real Project Proof from Lecture-Only Keywords:**
+1. **Impartiality Reassurance & Automatic Credit for Academic Proof:**
+   * Before clarifying any unsupported keywords, CareerCrucible explicitly reassures Marcus that it evaluates early-career profiles impartially on verified facts—counting **capstones, labs, TA duties, and club leadership** as valid primary proof so he never feels penalized for lacking a corporate internship.
+2. **Sequential Collaborative Evidence Triage (`1 of N`):**
    * **Verified Core Skills (Project-Proven):** `Python`, `Flask`, `PostgreSQL`, `SQL`, and `Git` were backed by multi-week implementation in his capstone project and TA duties.
    * **Coursework-Level Skills (Academic / Lab-Proven):** `Java` and `C++` were supported by data structures coursework and TA grading.
-   * **Flagged & Removed from Resume (Lecture-Only Exposure):** `Kubernetes`, `AWS`, and `Machine Learning` appeared in his skills header with zero backing projects or labs—preventing him from getting tripped up in technical interviews.
-2. **Enforced 1-Page Early-Career Layout & Title Integrity:**
+   * **Clarified Collaboratively & Moved to Growth Plan:** `Kubernetes`, `AWS`, and `Machine Learning` appeared in his skills header with zero backing projects or labs. CareerCrucible asked about them one skill at a time in an encouraging tone—explaining that without hands-on examples yet, taking them off his active resume protects him from gotcha questions in technical interviews.
+3. **Enforced 1-Page Early-Career Layout & Title Integrity:**
    * Kept his resume strictly to **1 page**, placed **Education** above projects/experience, and represented his capstone and club leadership honestly without calling them full-time engineering jobs.
-3. **Extracted Behavioral STAR Proof from Non-Corporate Roles:**
+4. **Extracted Behavioral STAR Proof from Non-Corporate Roles:**
    * Turned his TA debugging office hours and hackathon logistics into concrete behavioral stories covering communication, mentoring, and deadline ownership.
 
 ---
 
-## 3. Dual-Axis Fit Check & Actionable Gap Roadmap
+## 3. Decision-First Job Fit Audit & Actionable Gap Roadmap
 
-When scored against an **Associate Backend Developer** job description requiring REST APIs, relational databases, unit testing, and basic CI/CD pipelines:
+When evaluated against an **Associate Backend Developer** job description requiring REST APIs, relational databases, unit testing, and basic CI/CD pipelines:
 
-* **Technical / Domain Fit:** **74%** *(Strong Python/Flask REST API and PostgreSQL capstone proof; missing automated unit tests and CI/CD pipeline experience).*
-* **Work-Style / Cultural Alignment:** **86%** *(Proven peer mentoring as a TA, team collaboration on a 4-person capstone, and strong time management balancing work and school).*
-* **Composite Match Rating:** **78% — Competitive Entry-Level Candidate (With 1 High-Leverage Portfolio Fix)**
+### **Company / Role Overview**
+* **Location & Scope:** Remote / Hybrid (US) | Builds and maintains RESTful backend services, relational database schemas, automated tests, and CI/CD deployment workflows alongside a mid-sized product engineering team.
+* **Workplace Sentiment:** **Good** *(Early-career engineers highlight strong code-review mentorship, clear onboarding documentation, and supportive team leads.)*
+
+### **What to Weigh Before Applying**
+* **Skill Fit:** `~74%` *(4 of 6 core backend requirements verified; 2 gaps in automated unit testing and CI/CD pipelines)*
+* **Culture Fit:** `~86%` *(4 of 4 team operating norms aligned — proven peer mentoring as a TA, 4-person capstone teamwork, and strong time management)*
+
+**Your Python/Flask REST API, PostgreSQL schema design, Git workflow, and TA debugging experience directly satisfy the core backend fundamentals.** Before submitting your application, completing one focused weekend build will close both remaining technical gaps:
 
 ### 2-Week Capstone Proof Plan (Closing the CI/CD & Testing Gap)
-Instead of telling Marcus to passively watch tutorials, CareerCrucible scoped a concrete weekend/2-week build artifact on his existing capstone repo:
+Instead of telling Marcus to passively watch tutorials, CareerCrucible scoped a concrete build artifact on his existing capstone repo:
 * Add a `pytest` unit and integration test suite covering his Flask API endpoints.
 * Configure a free GitHub Actions workflow to run tests automatically on every pull request—turning `CI/CD` and `Automated Testing` from missing keywords into verifiable proof.
 
