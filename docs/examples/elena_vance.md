@@ -84,7 +84,7 @@ When asked about the **$1.2M budget gap**, CareerCrucible coached Elena to avoid
 ## Stage 5: Two-Sided Hiring Panel Comparison (Blind Review)
 On the employer side, the hiring panel runs incoming applicants through **Blind Resume Normalization** (stripping names, locations, and graduation years) before ranking:
 
-| Blind ID | Verified Evidence (`verified_metrics`) | Unverified Buzzwords (`unverified_claims`) | Panel Outcome |
+| Blind ID | Verified Evidence (Proven Outcomes) | Unverified Buzzwords (Gaps / Claims) | Panel Outcome |
 | :--- | :--- | :--- | :--- |
 | **Candidate #103** *(Hospital Insider)* | Managed **$1.8M budget variance**, **16 staff reviews**, and Epic workflows. | Accustomed to large hospital bureaucracy; limited turnaround agility. | **#1 — Advance** *(Probe hands-on clinic agility)* |
 | **Candidate #101** *(Elena Vance)* | Proven **11-provider flow redesign**, **zero-finding state inspection**, **12-person supervision**. | No $1.2M budget sign-off or formal HR evaluation authority yet. | **#2 — Advance** *(Probe budget & HR step-up)* |

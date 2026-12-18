@@ -21,9 +21,9 @@ Instead of hiding the 2022–2026 employment gap with vague year-only dates or i
 
 1. **Honest Timeline & Volunteer Integration:**
    * Kept exact employment dates (`2016–2022`) transparent while elevating her **Volunteer Treasurer** role (`2023–Present`) into a structured leadership section with quantified scope ($180K annual budget, 450+ families, QuickBooks Online migration, 100% on-time 501(c)(3) tax filings).
-2. **Recency-Aware Skill Weighting:**
-   * **Active / Current (`weight: 4–5`):** Monthly Variance Reporting, Budget Reconciliation, QuickBooks Online, and Excel Power Query (actively used in 2025–2026).
-   * **Legacy / Needs Refresher (`weight: 3`):** Tableau and SQL (`last_used: 2022` in production, currently in active refresher study)—included only when matched to the target job description rather than claimed as daily mastery.
+2. **Recency-Aware Skill Calibration:**
+   * **Active / Current Core Mastery:** Monthly Variance Reporting, Budget Reconciliation, QuickBooks Online, and Excel Power Query (actively used in 2025–2026).
+   * **Legacy / Needs Refresher:** Tableau and SQL (last used in production in 2022; currently in active refresher study)—included only when matched to the target job description rather than claimed as daily mastery.
 3. **Unverified Keyword Flag:**
    * Flagged *"financial modeling"* in her summary as needing a concrete example from her Heartland Mutual work before listing it as a core strength.
 
@@ -54,3 +54,11 @@ Instead of hiding the 2022–2026 employment gap with vague year-only dates or i
 ---
 
 © 2026 Jeremiah Stacey. All rights reserved.
+
+<!--
+Copyright (c) 2026 Jeremiah Stacey. All rights reserved.
+This repository has no open-source license. You may view and fork this repository
+on GitHub under GitHub's Terms of Service, but you may not copy, modify,
+distribute, or use this content without explicit written permission.
+See: https://github.com
+-->

@@ -9,7 +9,7 @@
 
 > **Visual Legend:**
 > * **Node Fill:** Slate Gray (`#edf2f7`) = Session Setup & Guardrail Step
-> * **Status Borders:** **Solid Border** = Available | **Dashed Border** (`5 5`) = In Progress | **Dotted Border** (`2 4`) = Planned
+> * **Status Borders:** **Solid Border** = Available
 
 ```mermaid
 flowchart TD
@@ -40,13 +40,10 @@ flowchart TD
     %% Styling Definitions
     classDef actorNode fill:#ffffff,stroke:#4a5568,stroke-width:2px,color:#1a202c,font-weight:bold
     classDef availableNode fill:#edf2f7,stroke:#4a5568,stroke-width:2.5px,color:#1a202c
-    classDef inProgressNode fill:#edf2f7,stroke:#4a5568,stroke-width:2px,stroke-dasharray: 5 5,color:#1a202c
-    classDef plannedNode fill:#edf2f7,stroke:#4a5568,stroke-width:2px,stroke-dasharray: 2 4,color:#1a202c
     classDef groupBox fill:#f7fafc,stroke:#cbd5e0,stroke-width:2px,color:#2d3748
 
     class AU actorNode
-    class UC03,UC04,UC05,UC06 availableNode
-    class UC01,UC02 inProgressNode
+    class UC01,UC02,UC03,UC04,UC05,UC06 availableNode
     class SG_Entry,SG_Runtime,SG_Exit groupBox
 ```
 
@@ -56,8 +53,8 @@ flowchart TD
 
 | ID | Behavior (What the Actor Does) | Explicit Value (What the Actor Gets) | Status | Roadmap Note |
 | :--- | :--- | :--- | :--- | :--- |
-| **UC-AU-01** | **Initialize Session & Select Track:** Starts a session and declares their active workflow (`Candidate`, `Hiring Panel`, or `Post-Hire Growth`). | Routes the AI assistant into the exact workflow rules and guardrails needed without manual setup. | `In Progress` | Streamlining interactive track selection at session start. |
-| **UC-AU-02** | **Bootstrap Baseline Plain-Text Profile:** Provides raw career notes, an existing resume, or a rough job description to populate starter plain-text templates. | Eliminates blank-page friction and formatting headaches while organizing career or team facts cleanly. | `In Progress` | Candidate intake prompts are live; unifying team-profile starter prompts. |
+| **UC-AU-01** | **Initialize Session & Select Track:** Starts a session and declares their active workflow (`Candidate`, `Hiring Panel`, `Post-Hire Growth`, `Team Capability Audit`, or `Market Benchmarking`). | Routes the AI assistant into the exact workflow rules and guardrails needed without manual setup. | `Available` | — |
+| **UC-AU-02** | **Bootstrap Baseline Plain-Text Profile:** Provides raw career notes, an existing resume, or a rough job description to populate starter plain-text templates. | Eliminates blank-page friction and formatting headaches while organizing career or team facts cleanly. | `Available` | — |
 | **UC-AU-03** | **Layer Custom Preferences & Target Context:** Combines base plain-text profiles with custom formatting preferences or target job descriptions. | Customizes tone, formatting, and targeting rules per session without overwriting core source-of-truth files. | `Available` | — |
 | **UC-AU-04** | **Resolve Formatting & Rule Conflicts:** Reviews and approves or rejects conflict alerts when custom preferences collide with baseline rules (such as page limits, bullet word caps, or job-title accuracy). | Prevents silent AI rule-breaking and preserves full human control over hard guardrails before generating documents. | `Available` | — |
 | **UC-AU-05** | **Enforce Zero-PII / Offline Execution:** Strips personally identifiable information or runs workflows inside a local/offline AI model (`Ollama`, `LM Studio`, `vLLM`). | Enables sensitive HR, compensation, or market analysis without exposing private data to external cloud services. | `Available` | — |
@@ -66,3 +63,11 @@ flowchart TD
 ---
 
 © 2026 Jeremiah Stacey. All rights reserved.
+
+<!--
+Copyright (c) 2026 Jeremiah Stacey. All rights reserved.
+This repository has no open-source license. You may view and fork this repository
+on GitHub under GitHub's Terms of Service, but you may not copy, modify,
+distribute, or use this content without explicit written permission.
+See: https://github.com
+-->

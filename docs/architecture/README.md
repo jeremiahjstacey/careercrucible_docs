@@ -6,20 +6,18 @@
 
 ---
 
-## Visual Conventions & Roadmap Legend
+## Visual Conventions & Legend
 
-All architecture diagrams and workflow catalogs share a consistent visual style so ownership and roadmap status are scannable at a glance:
+All architecture diagrams and workflow catalogs share a consistent visual style so ownership and status are scannable at a glance:
 
 ### Actor & Layer Color Coding
 * **Slate Gray (`#edf2f7`):** System Foundation, Session Setup, and Guardrails (`UC-AU`)
-* **Gold / Amber (`#fefcbf`):** Plain-Text Profile & Team Templates (Skills, Real Results, Work Style, and Team Norms)
+* **Gold / Amber (`#fefcbf`):** Plain-Text Profile & Team Templates (*Structured Experience Profile*, *Behavioral Proof & STAR Module*, *Work-Style & Narratives Module*, and *Team Operating Profile*)
 * **Blue (`#e8f1fb`):** Candidate, Student / Entry-Level, and Employee Growth Tracks (`UC-ST`, `UC-CN`, `UC-IC`)
 * **Green (`#e6f4ea`):** Hiring Manager & Calibrated Interview Panel Tracks (`UC-HM`, `UC-IP`)
 
-### Roadmap Status Borders
-* **Available (`30` workflows):** **Solid border** (`2.5px`) — Fully documented and ready to use today.
-* **In Progress (`5` workflows):** **Dashed border** (`5 5`) — Core templates exist; dedicated step-by-step prompts are being refined.
-* **Planned (`11` workflows):** **Dotted border** (`2 4`) — Identified roadmap workflows planned to complete the end-to-end loop.
+### Workflow Status Borders
+* **Available (`52` workflows):** **Solid border** (`2.5px`) — Fully implemented and ready to use today.
 
 ---
 
@@ -31,27 +29,27 @@ CareerCrucible is structured as a **closed-loop career flywheel** built on simpl
 flowchart LR
     subgraph Core ["Plain-Text Source of Truth (Application User)"]
         direction LR
-        Init["1. Session & Guardrails<br/>(UC-AU-01 to 05)<br/>3 Available | 2 In Progress"]
-        PlainText[("Plain-Text Templates<br/>Skills | STAR Proof | Work Style | Team Norms")]
-        Persist["Save Progress<br/>(UC-AU-06)<br/>1 Available"]
+        Init["1. Session & Guardrails<br/>(UC-AU-01 to 06)<br/>6 Available"]
+        PlainText[("Plain-Text Templates<br/>Experience | STAR Proof | Work Style | Team Norms")]
+        Persist["Save Progress<br/>(UC-AU-06)<br/>Available"]
     end
 
     subgraph Entry ["Entry Bridge"]
-        Student["2. Student / Entry-Level<br/>(UC-ST-01 to 04)<br/>3 Available | 1 In Progress"]
+        Student["2. Student / Entry-Level<br/>(UC-ST-01 to 04)<br/>4 Available"]
     end
 
     subgraph Hiring ["Two-Sided Hiring Arena"]
         direction TB
-        Cand["3A. Candidate Track<br/>(UC-CN-01 to 11)<br/>7 Available | 4 Planned"]
-        Emp["3B. Employer Track (HM & Panel)<br/>(UC-HM-01 to 06, 09-12 & UC-IP-01 to 06)<br/>10 Available | 1 In Progress | 5 Planned"]
+        Cand["3A. Candidate Track<br/>(UC-CN-01 to 13)<br/>13 Available"]
+        Emp["3B. Employer Track (HM & Panel)<br/>(UC-HM-01 to 06, 09-12, 14 & UC-IP-01 to 07)<br/>18 Available"]
         Cand <-->|"Calibrated Evidence, JDs & Rubrics"| Emp
     end
 
     subgraph Growth ["Post-Hire Flywheel"]
         direction TB
-        IC["4A. Employee Growth<br/>(UC-IC-01 to 07)<br/>4 Available | 1 In Progress | 2 Planned"]
-        Mgr["4B. Team Resilience<br/>(UC-HM-03, 07, 08)<br/>3 Available"]
-        IC <-->|"Scope, Mobility & Norms"| Mgr
+        IC["4A. Employee Growth<br/>(UC-IC-01 to 08)<br/>8 Available"]
+        Mgr["4B. Team Resilience & Onboarding<br/>(UC-HM-03, 07, 08, 13)<br/>4 Available"]
+        IC <-->|"Scope, Ramp-Up & Norms"| Mgr
     end
 
     %% Macro Flow
@@ -62,10 +60,10 @@ flowchart LR
     Hiring & Growth -. "Log New Wins" .-> Persist --> PlainText
 
     %% Styling
-    classDef foundation fill:#edf2f7,stroke:#4a5568,stroke-width:2px,color:#1a202c
+    classDef foundation fill:#edf2f7,stroke:#4a5568,stroke-width:2.5px,color:#1a202c
     classDef plaintext fill:#fefcbf,stroke:#d69e2e,stroke-width:2.5px,color:#744210,font-weight:bold
-    classDef cand fill:#e8f1fb,stroke:#2b6cb0,stroke-width:2px,color:#1a365d
-    classDef emp fill:#e6f4ea,stroke:#2f855a,stroke-width:2px,color:#1c4532
+    classDef cand fill:#e8f1fb,stroke:#2b6cb0,stroke-width:2.5px,color:#1a365d
+    classDef emp fill:#e6f4ea,stroke:#2f855a,stroke-width:2.5px,color:#1c4532
 
     class Init,Persist foundation
     class PlainText plaintext
@@ -77,16 +75,16 @@ flowchart LR
 
 ## Detailed Domain Architecture Index
 
-To keep diagrams readable and easy to follow, each phase is broken out into its own architecture guide mapping all **46 workflows**:
+To keep diagrams readable and easy to follow, each phase is broken out into its own architecture guide mapping all **52 workflows (`52 Available`)**:
 
 | Architecture Guide | Scope & Actors Covered | Workflow Count | Key Focus |
 | :--- | :--- | :---: | :--- |
-| **[`careercrucible_macro_architecture.md`](careercrucible_macro_architecture.md)** | **All 6 Roles** (`UC-AU`, `UC-ST`, `UC-CN`, `UC-HM`, `UC-IP`, `UC-IC`) | **46** (`30` Available, `5` In Progress, `11` Planned) | End-to-end career flywheel connecting plain-text profiles across entry, two-sided hiring, and post-hire growth. |
-| **[`careercrucible_foundation_architecture.md`](careercrucible_foundation_architecture.md)** | **Application User** (`UC-AU-01`–`06`) & **Student / Entry-Level** (`UC-ST-01`–`04`) | **10** (`7` Available, `3` In Progress, `0` Planned) | Plain-text session persistence, human-approved conflict checks, privacy/offline execution, and translating school projects into job proof. |
-| **[`careercrucible_hiring_architecture.md`](careercrucible_hiring_architecture.md)** | **Candidate** (`UC-CN-01`–`11`), **Hiring Manager** (`UC-HM-01`–`06`, `09`–`12`), & **Interview Panel** (`UC-IP-01`–`06`) | **27** (`17` Available, `1` In Progress, `9` Planned) | Two-sided hiring alignment: realistic job postings, dual-axis fit & ranking, structured 4-tier interviews, bias audits, offer closing, and constructive feedback. |
-| **[`careercrucible_post_hire_architecture.md`](careercrucible_post_hire_architecture.md)** | **Employee / IC** (`UC-IC-01`–`07`) & **Hiring Manager** (`UC-HM-01`, `03`, `07`, `08`) | **9 unique** (`6` Available, `1` In Progress, `2` Planned; `11` shown) | Day-1 working-style alignment, ongoing win tracking, internal team transfers, single-person skill-bottleneck checks, and promotion packets. |
+| **[`careercrucible_macro_architecture.md`](careercrucible_macro_architecture.md)** | **All 6 Roles** (`UC-AU`, `UC-ST`, `UC-CN`, `UC-HM`, `UC-IP`, `UC-IC`) | **52** (`52` Available) | End-to-end career flywheel connecting plain-text profiles across entry, two-sided hiring, and post-hire growth. |
+| **[`careercrucible_foundation_architecture.md`](careercrucible_foundation_architecture.md)** | **Application User** (`UC-AU-01`–`06`) & **Student / Entry-Level** (`UC-ST-01`–`04`) | **10** (`10` Available) | Plain-text session persistence, human-approved conflict checks, privacy/offline execution, and translating school projects into job proof. |
+| **[`careercrucible_hiring_architecture.md`](careercrucible_hiring_architecture.md)** | **Candidate** (`UC-CN-01`–`13`), **Hiring Manager** (`UC-HM-01`–`06`, `09`–`12`, `14`), & **Interview Panel** (`UC-IP-01`–`07`) | **31** (`31` Available) | Two-sided hiring alignment: realistic job postings, recruiter intake calibration, dual-axis fit & ranking, 4-tier interviews, structured reference checks, and offer closing. |
+| **[`careercrucible_post_hire_architecture.md`](careercrucible_post_hire_architecture.md)** | **Employee / IC** (`UC-IC-01`–`08`) & **Hiring Manager** (`UC-HM-01`, `03`, `07`, `08`, `13`) | **11 unique** (`11` Available; `13` shown) | Day-1 working-style alignment, 30–60–90 day ramp-up plans, 1:1 win digests, single-person skill-bottleneck checks, and promotion packets. |
 
-*(Note: `UC-HM-01` and `UC-HM-03` appear in both the Hiring and Post-Hire diagrams because team operating profiles and role-drift checks govern both external hiring and internal promotions, summing to **46 unique workflows**.)*
+*(Note: `UC-HM-01` and `UC-HM-03` appear in both the Hiring and Post-Hire diagrams because team operating profiles and role-drift checks govern both external hiring and internal promotions, summing to **52 unique workflows**.)*
 
 ---
 
@@ -100,13 +98,13 @@ To keep diagrams readable and easy to follow, each phase is broken out into its 
 ---
 
 ## Related Role & Workflow Catalogs
-* [`docs/usecases/README.md`](../usecases/README.md) — Master catalog index and 46-workflow coverage summary
+* [`docs/usecases/README.md`](../usecases/README.md) — Master catalog index and 52-workflow coverage summary
 * [`application_user.md`](../usecases/application_user.md) — Session setup, custom preferences, and guardrails (`UC-AU-01`–`06`)
 * [`student_applicant.md`](../usecases/student_applicant.md) — Early-career and academic project translation (`UC-ST-01`–`04`)
-* [`candidate.md`](../usecases/candidate.md) — Active job search, career pivots, resume building, interview prep, and offer negotiation (`UC-CN-01`–`11`)
-* [`hiring_manager.md`](../usecases/hiring_manager.md) — Team calibration, job descriptions, candidate ranking, offer closing, and team health (`UC-HM-01`–`12`)
-* [`interview_panel.md`](../usecases/interview_panel.md) — Blind resume review, structured interviews, and calibrated `1–5` scoring (`UC-IP-01`–`06`)
-* [`employee.md`](../usecases/employee.md) — Post-hire win logging, internal mobility checks, reviews, and promotion packets (`UC-IC-01`–`07`)
+* [`candidate.md`](../usecases/candidate.md) — Active job search, project proof extraction, layoff triage, resume building, interview prep, and offer negotiation (`UC-CN-01`–`13`)
+* [`hiring_manager.md`](../usecases/hiring_manager.md) — Team calibration, recruiter intake briefs, candidate ranking, 30–60–90 day onboarding, and team health (`UC-HM-01`–`14`)
+* [`interview_panel.md`](../usecases/interview_panel.md) — Blind resume review, structured interviews, reference checks, and calibrated `1–5` scoring (`UC-IP-01`–`07`)
+* [`employee.md`](../usecases/employee.md) — Post-hire 1:1 win digests, 30–60–90 day ramp-up plans, reviews, and promotion packets (`UC-IC-01`–`08`)
 
 ---
 

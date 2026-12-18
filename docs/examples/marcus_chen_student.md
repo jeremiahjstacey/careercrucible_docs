@@ -27,9 +27,9 @@ Marcus had no full-time industry internships and handed CareerCrucible a typical
 Instead of letting an AI pad his resume with buzzwords or invent enterprise scale, CareerCrucible applied its **Student Translation & Evidence-Over-Keywords** guardrails:
 
 1. **Separated Real Project Proof from Lecture-Only Keywords:**
-   * **Verified Core Skills (`weight: 4`):** `Python`, `Flask`, `PostgreSQL`, `SQL`, and `Git` were backed by multi-week implementation in his capstone project and TA duties.
-   * **Coursework-Level Skills (`weight: 3`):** `Java` and `C++` were supported by data structures coursework and TA grading.
-   * **Flagged & Removed from Resume (`weight: 1–2`):** `Kubernetes`, `AWS`, and `Machine Learning` appeared in his skills header with zero backing projects or labs—preventing him from getting tripped up in technical interviews.
+   * **Verified Core Skills (Project-Proven):** `Python`, `Flask`, `PostgreSQL`, `SQL`, and `Git` were backed by multi-week implementation in his capstone project and TA duties.
+   * **Coursework-Level Skills (Academic / Lab-Proven):** `Java` and `C++` were supported by data structures coursework and TA grading.
+   * **Flagged & Removed from Resume (Lecture-Only Exposure):** `Kubernetes`, `AWS`, and `Machine Learning` appeared in his skills header with zero backing projects or labs—preventing him from getting tripped up in technical interviews.
 2. **Enforced 1-Page Early-Career Layout & Title Integrity:**
    * Kept his resume strictly to **1 page**, placed **Education** above projects/experience, and represented his capstone and club leadership honestly without calling them full-time engineering jobs.
 3. **Extracted Behavioral STAR Proof from Non-Corporate Roles:**
@@ -75,3 +75,11 @@ Instead of telling Marcus to passively watch tutorials, CareerCrucible scoped a 
 ---
 
 © 2026 Jeremiah Stacey. All rights reserved.
+
+<!--
+Copyright (c) 2026 Jeremiah Stacey. All rights reserved.
+This repository has no open-source license. You may view and fork this repository
+on GitHub under GitHub's Terms of Service, but you may not copy, modify,
+distribute, or use this content without explicit written permission.
+See: https://github.com
+-->

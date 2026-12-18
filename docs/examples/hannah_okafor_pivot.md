@@ -20,7 +20,7 @@ Hannah had spent a decade in public education and struggled to translate her cla
 ## 2. How CareerCrucible Audited & Translated Her Profile
 
 * **Separated Operational Mechanics from "Corporate Cosplay":** Instead of letting an AI rewrite *"taught 140 high school students"* into fake corporate jargon like *"managed 140 enterprise stakeholders,"* CareerCrucible preserved her true educational titles while highlighting the exact transferable mechanics corporate L&D teams hire for: **multi-instructor curriculum standardization, LMS module authoring, rubric calibration, peer coaching, and $18K budget administration**.
-* **Surfaced Missing Corporate Tooling (`target_upskilling`):** Flagged that while she built digital courses in **Canvas LMS**, corporate instructional design postings frequently look for **Articulate Storyline / Rise** and **ADDIE / Kirkpatrick evaluation terminology**, adding free trial labs and framework mapping to her study roadmap.
+* **Surfaced Missing Corporate Tooling (Active Upskilling Roadmap):** Flagged that while she built digital courses in **Canvas LMS**, corporate instructional design postings frequently look for **Articulate Storyline / Rise** and **ADDIE / Kirkpatrick evaluation terminology**, adding free trial labs and framework mapping to her study roadmap.
 * **Dual-Axis Fit Score (Corporate Instructional Designer Role):**
   * **Domain & Capability Fit:** **79%** *(Proven curriculum redesign with a +16 percentage-point assessment gain, LMS authoring, peer mentoring, and rubric calibration; missing corporate authoring software like Articulate 360).*
   * **Work-Style Alignment:** **91%** *(High-ownership builder who turns scattered instructional practices into repeatable, measurable systems).*
@@ -37,3 +37,11 @@ Hannah had spent a decade in public education and struggled to translate her cla
 ---
 
 © 2026 Jeremiah Stacey. All rights reserved.
+
+<!--
+Copyright (c) 2026 Jeremiah Stacey. All rights reserved.
+This repository has no open-source license. You may view and fork this repository
+on GitHub under GitHub's Terms of Service, but you may not copy, modify,
+distribute, or use this content without explicit written permission.
+See: https://github.com
+-->

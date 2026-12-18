@@ -6,12 +6,20 @@
 
 ---
 
+## Offline Workspace Setup (3-Step Local Pattern)
+
+1. **Copy Core Guardrails + Active Track:** Place the base orchestrator guardrails and your active workflow track playbook (*Candidate Career Track*, *Hiring Panel Calibration Track*, *Post-Hire Growth Track*, *Team Capability Audit Track*, or *Zero-PII Market Benchmarking Track*) into an approved internal folder or enterprise workspace.
+2. **Keep Profile Modules Local:** Store your *Structured Experience Profile*, *Behavioral Proof & STAR Module*, *Work-Style & Narratives Module*, and *Team Operating Profile* exclusively on approved internal drives—never on public cloud pasteboards.
+3. **Disable Live Link Generation:** Instruct the local model to follow CareerCrucible's offline portability rule—outputting skill topic names, official documentation titles, and internal training subjects instead of external URLs.
+
+---
+
 ## What Works Natively vs. Offline Adjustments
 
 | Workflow | Offline / Intranet Behavior | Recommended Adjustment |
 | :--- | :--- | :--- |
 | **Resume Normalization, Fit Scoring & Tailoring** | **100% Native** | Self-contained in chat context; works identically offline. |
-| **Hiring Panel Normalization & Calibration** | **100% Native** | Ideal for HR and engineering teams prohibited from sending candidate personal data to public cloud tools. |
+| **Hiring Panel Normalization & Calibration** | **100% Native** | Ideal for HR, operations, and engineering teams prohibited from sending candidate personal data to public cloud tools. |
 | **Skill Gap & Upskilling Discovery** | **Works from model knowledge (no live link checks)** | Without internet access, offline models cannot verify live URLs. Ask the model to output **skill topics, official documentation names, or internal training subjects** rather than clickable links. |
 | **`.docx` Document Export** | **Depends on chat environment** | If your intranet chat UI lacks a file-generation sandbox, instruct the model to output **clean Markdown** and convert locally via Word or Pandoc. |
 | **Smaller Local Models (7B–14B parameters)** | **High reliability via modular inputs** | Provide **only** the specific plain-text profile sections needed for the active step rather than pasting everything at once to keep context windows lean. |
@@ -20,7 +28,7 @@
 
 ## Dual-Profile Pattern for Restricted Environments
 If you work on proprietary, regulated, or classified programs:
-1. **Internal Plain-Text Profile:** Maintain a private profile on your approved intranet AI with full project context to generate internal promotion packets, transfer applications, and team onboarding bios.
+1. **Internal Plain-Text Profile:** Maintain a private *Structured Experience Profile* on your approved intranet AI with full project context to generate internal promotion packets, transfer applications, and team onboarding charters.
 2. **Sanitized External Profile:** Maintain a separate public-safe profile with generalized metrics and industry-standard terminology for external job applications.
 
 ---

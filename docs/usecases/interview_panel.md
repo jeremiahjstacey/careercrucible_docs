@@ -1,65 +1,20 @@
-# Actor: Interview Panel *(Calibrated Evaluators)*
+# Actor Catalog: Interview Panelist (`UC-IP-*`)
 
-* **Role Scope:** Individual interviewers, technical screeners, and peer evaluators conducting blind resume normalization, structured evidence review, structured interviews, and calibrated `1–5` scoring anchored to a Hiring Manager's **Team Operating Profile** (`UC-HM-01`).
-
----
-
-## Lifecycle Flow
-
-> **Visual Legend:**
-> * **Node Fill:** Green (`#e6f4ea`) = Employer / Evaluator Workflow Step
-> * **Status Borders:** **Solid Border** = Available | **Dashed Border** = In Progress | **Dotted Border** = Planned
-
-```mermaid
-flowchart TD
-    IP(["Interview Panel"])
-
-    subgraph SG_Screening["1. Pre-Interview Calibration & Evidence Review"]
-        direction TB
-        UC01["UC-IP-01: Normalize Resumes via Blind Review"]
-        UC06["UC-IP-06: Review Candidate Structured Evidence Summary"]
-        UC02["UC-IP-02: Review Candidate Evidence Gaps & Tier Assignments"]
-    end
-
-    subgraph SG_Interview["2. Live Interview Execution"]
-        direction TB
-        UC03["UC-IP-03: Conduct 4-Tier Structured Interview"]
-        UC04["UC-IP-04: Capture & Score Evidence on 1-5 Rubric"]
-    end
-
-    subgraph SG_Calibration["3. Panel Alignment"]
-        direction TB
-        UC05["UC-IP-05: Audit Panelist Scores for Bias & Drift"]
-    end
-
-    IP --> UC01 --> UC02
-    IP -. "Optional Opt-In" .-> UC06 --> UC02
-    UC02 --> UC03 --> UC04 --> UC05
-
-    %% Styling Definitions
-    classDef actorNode fill:#ffffff,stroke:#4a5568,stroke-width:2px,color:#1a202c,font-weight:bold
-    classDef realizedNode fill:#e6f4ea,stroke:#2f855a,stroke-width:2.5px,color:#1c4532
-    classDef backlogNode fill:#e6f4ea,stroke:#2f855a,stroke-width:2px,stroke-dasharray: 2 4,color:#1c4532
-    classDef groupBox fill:#f7fafc,stroke:#9ae6b4,stroke-width:2px,color:#2f855a
-
-    class IP actorNode
-    class UC01,UC02,UC03,UC04 realizedNode
-    class UC05,UC06 backlogNode
-    class SG_Screening,SG_Interview,SG_Calibration groupBox
-```
+**Role:** Technical interviewers, peer panelists, cross-functional interviewers, and hiring committee members conducting blind resume reviews, evidence-validated interviews, and calibrated scoring debriefs.
 
 ---
 
-## Use Case Catalog
+## Use Case Index (7 Workflows)
 
-| ID | Behavior (What the Actor Does) | Explicit Value (What the Actor Gets) | Status | Roadmap / Example |
+| ID | Use Case | Workflow Summary | Status | Anchor / Example |
 | :--- | :--- | :--- | :--- | :--- |
-| **UC-IP-01** | **Normalize Resumes via Blind Review:** Strips identifying details, pedigree signals, and formatting polish from incoming resumes to extract proven outcomes vs. unverified buzzwords. | Reduces halo/affinity bias and ensures every applicant is evaluated on identical evidence standards before ranking (`UC-HM-04`). | Available | Blind review screening workflow; see [Hiring Panel Calibration](../examples/hiring_panel_calibration.md) & [Elena Vance](../examples/elena_vance.md). |
-| **UC-IP-02** | **Review Candidate Evidence Gaps & Tier Assignments:** Inspects a candidate's normalized evidence profile alongside assigned interview tiers (`UC-HM-05`) prior to the session. | Prevents duplicate questions across panelists and focuses each interviewer on specific unverified claims or scope boundaries. | Available | Pre-interview panel brief; see [Hiring Panel Calibration](../examples/hiring_panel_calibration.md). |
-| **UC-IP-03** | **Conduct 4-Tier Structured Interview:** Executes targeted behavioral and domain probes from the generated interview guide anchored to real team workflows. | Replaces ad-hoc "brainteasers" or gut-feel chats with a consistent, high-signal conversation across all candidates. | Available | 4-Tier structured interview guide; see [Hiring Panel Calibration](../examples/hiring_panel_calibration.md) & [Elena Vance](../examples/elena_vance.md). |
-| **UC-IP-04** | **Capture & Score Evidence on `1–5` Rubric:** Maps observed candidate responses and concrete examples directly against calibrated `1–5` behavioral and domain anchors. | Produces defensible, evidence-cited ratings rather than vague *"seemed smart"* or *"not a culture fit"* impressions. | Available | Calibrated `1–5` scoring rubric; see [Hiring Panel Calibration](../examples/hiring_panel_calibration.md) & [Elena Vance](../examples/elena_vance.md). |
-| **UC-IP-05** | **Audit Panelist Scores for Bias & Drift:** Runs raw panelist notes through CareerCrucible's candor checks to flag unsupported `1` or `5` scores, vibe-based rationales, or unprobed rubric criteria before debrief (`UC-HM-06`). | Catches grader drift and subjective bias before panel calibration, ensuring high-stakes hiring decisions rest on documented proof. | Planned | Pre-debrief rubric audit workflow. |
-| **UC-IP-06** | **Review Candidate Structured Evidence Summary:** Reads an opt-in, PII-stripped evidence summary submitted alongside a resume to link claims directly to measurable outcomes before interviews. | Eliminates manual resume-to-rubric translation (`UC-IP-01`) and lets calibrated panels spend live interview time probing deeper edge cases. | Planned | Optional two-sided evidence summary format. |
+| **`UC-IP-01`** | Normalize Candidate Resumes for Blind Review | Strip names, locations, graduation years, and identifying links while separating verified metrics from unverified claims. | Available | [`hiring_panel_calibration.md`](../examples/hiring_panel_calibration.md), [`elena_vance.md`](../examples/elena_vance.md) |
+| **`UC-IP-02`** | Probe Depth & End-to-End Ownership (Tier 1) | Generate targeted interview questions verifying hands-on execution behind top resume metrics versus passive participation. | Available | [`hiring_panel_calibration.md`](../examples/hiring_panel_calibration.md) |
+| **`UC-IP-03`** | Test Unverified Resume Keywords (Tier 2) | Build scenario-based diagnostic questions anchored to real failure modes to test unsupported buzzwords. | Available | [`hiring_panel_calibration.md`](../examples/hiring_panel_calibration.md) |
+| **`UC-IP-04`** | Evaluate Role Gaps & Work-Style Fit (Tiers 3–4) | Pair missing domain scenarios with `1–5` behavioral scoring anchors tied to your Team Operating Profile. | Available | [`hiring_panel_calibration.md`](../examples/hiring_panel_calibration.md) |
+| **`UC-IP-05`** | Audit Panelist Scores for Bias & Anchor Drift | Compare individual panelist `1–5` ratings across candidates to flag inconsistent scoring or ungrounded gut-feel overrides. | Available | [`hiring_panel_calibration.md`](../examples/hiring_panel_calibration.md) |
+| **`UC-IP-06`** | Review Structured Candidate Evidence Summary | Inspect standardized, blind-reviewed candidate evidence packets side-by-side before panel debriefs. | Available | [`hiring_panel_calibration.md`](../examples/hiring_panel_calibration.md) |
+| **`UC-IP-07`** | Generate Structured Reference Check Guide | Convert finalist unverified claims and borderline `1–5` interview scores into 3–4 targeted reference-verification questions for former managers or peers. | Available | [`hiring_panel_calibration.md`](../examples/hiring_panel_calibration.md) |
 
 ---
 

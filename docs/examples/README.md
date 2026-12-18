@@ -2,7 +2,7 @@
 
 # CareerCrucible Walkthrough Examples
 
-These end-to-end walkthroughs show **CareerCrucible** in action across real-world scenarios—from non-technical career transitions, military-to-civilian translations, and degree-equivalent experience to structured hiring panel calibration.
+These end-to-end walkthroughs show **CareerCrucible** in action across real-world scenarios—from non-technical zero-code setup, career transitions, and military-to-civilian translations to degree-equivalent experience and structured hiring panel calibration.
 
 > **IP & Privacy Note:** Each example demonstrates the user experience, guardrail decisions, and final outputs at an input-to-output level while keeping underlying private prompt rules and internal configuration schemas encapsulated.
 
@@ -12,6 +12,7 @@ These end-to-end walkthroughs show **CareerCrucible** in action across real-worl
 
 | Walkthrough | Scenario & Track | Key Guardrails & Capabilities Demonstrated |
 | :--- | :--- | :--- |
+| **[Zero-Tech Setup & Multi-Day Campaign (`non_technical_setup_walkthrough.md`)](non_technical_setup_walkthrough.md)** | **Non-Technical Onboarding & Multi-Session Tracker** | Shows how a user with zero coding, Git, or YAML experience sets up a single Desktop folder, converts an old Word resume into a structured profile, and uses a plain-text `tasks.md` checklist to carry gap notes across multiple evening chat sessions. |
 | **[Healthcare Clinic Coordinator (`elena_vance.md`)](elena_vance.md)** | **Non-Tech Career Advancement & Two-Sided Loop** | Catches unverified budget claims and expired credentials, computes an honest `80%` stretch fit score, builds a free upskilling plan, prepares gap-targeted interview bridges, compares against competing applicants in blind panel review, and generates a Day-1 team onboarding charter. |
 | **[Early-Career CS Graduate (`marcus_chen_student.md`)](marcus_chen_student.md)** | **Student / Entry-Level Translation Track** | Translates academic coursework, capstone engineering, and student club leadership into verified capability proof—separating project-proven skills from lecture-only buzzwords and scoping a 2-week portfolio build to close a missing requirement. |
 | **[Self-Taught Systems Specialist (`devon_brooks_no_degree.md`)](devon_brooks_no_degree.md)** | **Experience-Over-Credentials (No Degree Track)** | Demonstrates how multi-year hands-on production ownership, quantified uptime metrics, and active certifications satisfy *"Bachelor's degree or equivalent experience"* job gates without fabricating academic history or inflating formal titles. |
@@ -24,3 +25,11 @@ These end-to-end walkthroughs show **CareerCrucible** in action across real-worl
 ---
 
 © 2026 Jeremiah Stacey. All rights reserved.
+
+<!--
+Copyright (c) 2026 Jeremiah Stacey. All rights reserved.
+This repository has no open-source license. You may view and fork this repository
+on GitHub under GitHub's Terms of Service, but you may not copy, modify,
+distribute, or use this content without explicit written permission.
+See: https://github.com
+-->

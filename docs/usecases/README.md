@@ -8,13 +8,13 @@ This directory catalogs every user workflow supported by **CareerCrucible**—fr
 
 | Actor / Role | Core Focus | Workflows | Status Breakdown |
 | :--- | :--- | :---: | :--- |
-| **[Application User](application_user.md)** | Session setup, rule precedence, privacy boundaries, and continuous improvement | **8** | 7 Available • 1 Planned |
-| **[Student / Early-Career Applicant](student_applicant.md)** | Translating coursework and campus clubs into capability proof, scoping portfolio builds, and 1-page resumes | **5** | 4 Available • 1 Planned |
-| **[Job Candidate](candidate.md)** | Dual-axis job-fit scoring, company culture research, gap-targeted upskilling, tailored applications, and interview prep | **11** | 9 Available • 2 Planned |
-| **[Hiring Manager / Team Lead](hiring_manager.md)** | Team operating baselines, market benchmarking, blind resume review, 4-tier interview guides, and 30-60-90 day onboarding | **13** | 8 Available • 5 Planned |
-| **[Interview Panelist](interview_panel.md)** | Blind resume review, evidence-validated interview guides, `1–5` scoring rubrics, and post-loop calibration | **4** | 4 Available |
-| **[Employee / Internal Contributor](employee.md)** | Day-1 onboarding charters, 30-60-90 day ramp-up roadmaps, promotion packets, and role-evolution audits | **7** | 4 Available • 3 Planned |
-| **Total Across All Roles** | **Complete Two-Sided Career & Hiring Lifecycle** | **48** | **36 Available • 12 Planned** |
+| **[Application User](application_user.md)** | Session setup, rule precedence, privacy boundaries, and continuous improvement | **6** | **6 Available** |
+| **[Student / Early-Career Applicant](student_applicant.md)** | Translating coursework and campus clubs into capability proof, scoping portfolio builds, and 1-page resumes | **4** | **4 Available** |
+| **[Job Candidate](candidate.md)** | Dual-axis job-fit scoring, company culture research, project artifact extraction, gap-targeted upskilling, layoff triage, and interview prep | **13** | **13 Available** |
+| **[Hiring Manager / Team Lead](hiring_manager.md)** | Team operating baselines, market benchmarking, recruiter intake briefs, blind resume review, 4-tier interview guides, and 30-60-90 day onboarding | **14** | **14 Available** |
+| **[Interview Panelist](interview_panel.md)** | Blind resume review, evidence-validated interview guides, `1–5` scoring rubrics, structured reference checks, and post-loop calibration | **7** | **7 Available** |
+| **[Employee / Internal Contributor](employee.md)** | Day-1 onboarding charters, 30-60-90 day ramp-up roadmaps, 1:1 win digests, promotion packets, and role-evolution audits | **8** | **8 Available** |
+| **Total Across All Roles** | **Complete Two-Sided Career & Hiring Lifecycle** | **52** | **52 Available** |
 
 ---
 
@@ -50,13 +50,11 @@ flowchart LR
 
 ---
 
-## Reading the Roadmap Status Labels
+## Reading the Status Labels
 
 Throughout each actor catalog, workflow status is shown using plain-text labels and Mermaid border styles:
 
 * **Available** *(Solid border)* — Ready to use today with existing templates and guides.
-* **In Progress** *(Dashed border)* — Actively being refined for upcoming releases.
-* **Planned** *(Dotted border)* — Scoped on the product roadmap for future releases.
 
 ---
 
