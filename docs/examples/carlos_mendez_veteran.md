@@ -33,7 +33,7 @@
 
 When Carlos loads his raw military resume into CareerCrucible, four critical guardrails activate automatically:
 
-1. **Unclassified & OPSEC Framing Guardrail:** Strips `Top Secret clearance` from the resume header by default (unless explicitly requested for a cleared defense role) and removes specific operational deployment names (*Operation Inherent Resolve*) and military acronyms (`LRS`, `UDM`, `WRM`, `Wing ORI`, `NCOIC`) in favor of unclassified civilian logistics terminology.
+1. **Quick OPSEC & Target Sector Check:** Confirms upfront whether Carlos is targeting **commercial private-sector roles** (stripping `Top Secret clearance` and deployment names like *Operation Inherent Resolve* for public OPSEC protection) or **cleared defense contractors** (keeping clearance visible), while translating military acronyms (`LRS`, `UDM`, `WRM`, `Wing ORI`, `NCOIC`) into plain civilian logistics terminology.
 2. **Title Integrity Guardrail:** Preserves his accurate military rank/billet (*Logistics Readiness Superintendent / Flight Chief (E-7), U.S. Air Force*) while pairing it with clear civilian functional scope (*"Operating in a Regional Operations & Supply Chain Manager capacity"*) so background checks match 100% without confusing civilian HR screeners.
 3. **Evidence-Over-Keywords & Collaborative Clarification:**
    * **Verified High-Impact Metrics:** Supervising **38 personnel**, managing **\$14M in inventory/equipment accountability** with zero audit loss, and maintaining **99.4% readiness compliance** across 450+ staff are concrete, high-weight civilian management proof points.

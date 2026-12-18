@@ -31,6 +31,7 @@ Before generating external resumes or internal promotion materials, CareerCrucib
    * Separates **Baseline Duties Mastered** (tier-2 tickets, SQL reporting) from **Net-New Next-Level Scope** (4-team pipeline architecture, $340K duplicate billing prevention, 5-analyst onboarding, sprint risk scoping).
 3. **Evidence-Over-Keywords & Collaborative Clarification:**
    * Anchors every next-level ladder claim directly to quantified metrics (`$340K` saved, `4` teams supported, `5` analysts mentored) rather than subjective adjectives (*"hardworking," "go-to person"*), while clarifying any unquantified onboarding gains collaboratively before finalizing the packet.
+4. **Audience & Rubric Check First:** Confirms upfront whether Samir needs an **Internal Promotion / Re-Leveling Brief**, an **External Scope-Evolution Resume**, or **Both**, and anchors the readiness check directly to his company's next-level ladder criteria.
 
 ---
 

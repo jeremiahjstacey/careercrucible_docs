@@ -69,6 +69,7 @@ Compare the candidates against the role requirements below and give me:
 | **[Zero-PII Market Benchmarking](docs/market-benchmarking.md)** | Research live market demand, skill frequencies, and compensation signals using public job postings—with zero personal data uploaded. |
 | **[Air-Gapped & Enterprise Deployments](docs/air-gapped-deployments.md)** | Run CareerCrucible completely offline on local hardware or internal enterprise AI instances. |
 | **[System Architecture](docs/architecture/README.md)** | Visual Mermaid diagrams mapping data flow, guardrails, and lifecycle loops across the entire system. |
+| **[QA & Edge-Case Validation](docs/validation-and-testing.md)** | How CareerCrucible is stress-tested across 42 persona journeys, adversarial prompts, and offline models to ensure clarity and zero fabrication. |
 | **[Terms & Definitions](docs/glossary.md)** | Plain-English glossary of CareerCrucible's core plain-text modules, calibration terms, and hiring concepts. |
 
 ---
