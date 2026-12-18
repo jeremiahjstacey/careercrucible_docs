@@ -8,39 +8,56 @@
 
 ## At a Glance
 
-> **Stop the AI resume arms race—for both candidates and hiring teams.**  
-> Standard AI tools flatter job seekers with inflated buzzwords while flooding hiring managers with identical, keyword-stuffed resumes. **CareerCrucible** replaces hype and guesswork with portable plain-text files that force any AI assistant to tell the truth: grounding job seekers in verified proof and helping hiring panels evaluate candidates against how their team *actually* works.
+> **Stop the AI resume arms race—for both job seekers and hiring teams.**  
+> Standard AI tools flatter candidates with inflated buzzwords while flooding hiring managers with identical, keyword-stuffed resumes. **CareerCrucible** replaces hype and guesswork with portable plain-text files that force any AI assistant to tell the truth—turning real work history into proof-backed applications and calibrated hiring rubrics.
 
 ---
 
-## Choose Your Path (Start in 5 Minutes)
+## Try It Right Now in 5 Minutes (Zero Installs, Any AI)
 
-No coding, software installs, or special accounts required—just copy a prompt into **ChatGPT, Claude, Gemini, or any offline AI**:
+No coding, accounts, or special software required. Open **[ChatGPT](https://chatgpt.com)**, **[Claude](https://claude.ai)**, or **[Gemini](https://gemini.google.com)**, pick your side of the table, and paste the prompt below:
 
-| If You Are... | Start Here | What You'll Get in Your First Session |
-| :--- | :--- | :--- |
-| **Job Seeker, Student, or Career Changer** | 👉 **[Candidate Quickstart Guide](QUICKSTART_CANDIDATE.md)** | An honest `0–100%` job-fit score, the exact interview questions they will grill you on, and a proof-only tailored resume. |
-| **Hiring Manager, Recruiter, or Interview Panel** | 👉 **[Hiring Panel Quickstart Guide](QUICKSTART_HIRING.md)** | Blind resume screening (`verified metrics` vs. fluff), candidate ranking, and a `1–5` anchored interview rubric. |
+<details open>
+<summary><strong>🎯 For Job Seekers, Students & Career Changers — Honest Fit & Gap Check</strong></summary>
+
+Paste your **current resume** and a **job posting** into any AI chat with this prompt:
+
+> *"Act as an honest, evidence-strict career coach using CareerCrucible rules: never invent metrics, never pad my job titles, and flag any skill on my resume that lacks concrete proof. Compare my attached resume against this job posting and give me: (1) an honest 0–100% fit score separating domain skills from work-style fit, (2) the exact gaps or unverified claims an interviewer will grill me on, and (3) a focused study plan with free resources to close my top gaps."*
+
+</details>
+
+<details>
+<summary><strong>🧭 For Hiring Managers, Recruiters & Interview Panels — Blind Resume Screen & Rubric</strong></summary>
+
+Paste your **Job Description** and **1 or more candidate resumes** into your approved AI chat with this prompt:
+
+> *"Act as a calibrated hiring panel facilitator using CareerCrucible rules: strip candidate names, addresses, graduation years, and personal links for blind review; separate verified metrics and concrete outcomes from unverified resume buzzwords; check mandatory eligibility gates (Pass | Verify | Missing); rank candidates on Domain Fit vs. Work-Style Alignment; and generate 3 targeted interview questions with 1–5 scoring anchors to probe each candidate's biggest unverified claims or gaps."*
+
+</details>
 
 ---
 
-## Why CareerCrucible Exists
+## Why Normal People & Teams Love CareerCrucible
 
-* **For Job Seekers:** Standard AI rewrites your resume with corporate fluff and tells you you're a *"95% match"*—leaving you exposed when real interview questions start. CareerCrucible builds resumes strictly from verified outcomes and flags missing requirements up front.
-* **For Hiring Teams:** Every applicant submits an AI-polished resume full of unverified claims, burying real practitioners and leaving panels to rely on vague job postings and gut-feel debriefs. CareerCrucible strips out buzzwords and anchors interviews to how your team *actually* works day to day.
+* **No More "95% Match" Traps:** Standard AI tells you what you want to hear—until an interviewer asks how you actually did something on your resume. CareerCrucible builds applications strictly from verified outcomes and coaches you on real gaps *before* interview day.
+* **Build Once, Reuse Everywhere:** Stop painfully rewriting static Word documents for every application. Organize your real wins, projects, and work style once into simple plain-text modules that any AI can read and tailor in seconds.
+* **Fair, Blind Hiring Without the Buzzword Fog:** Hiring teams strip names, addresses, and graduation years up front, separate proven results from resume fluff, and score every candidate against how the team *actually* works day to day.
+* **Works Beyond Job Hunting:** Carry the exact same profile into Day-1 *"How to Work With Me"* team charters, two-sided 30–60–90 day ramp-up plans, and evidence-backed promotion packets.
+* **100% Portable & Private:** Your career history lives in plain-text files you own—never locked inside a paid subscription or SaaS database, and completely compatible with offline, air-gapped enterprise AI models.
 
 ---
 
-## Real-World Walkthroughs & Guides
+## Explore Real-World Examples & Guides
 
 | Guide | Audience | What You'll Find |
 | :--- | :--- | :--- |
-| **[9 Real-World Walkthroughs](docs/examples/README.md)** | Everyone | Step-by-step examples across healthcare operations, students, military transitions, career pivots, returnships, and blind hiring panels. |
-| **[Post-Hire Growth & Ramp-Up Plans](docs/beyond-job-hunting.md)** | Employees & Team Leads | Day-1 *"How to Work With Me"* charters, two-sided 30–60–90 day ramp-up plans, win logging, and promotion packets. |
-| **[Job Market Benchmarking](docs/market-benchmarking.md)** | Hiring Managers & Candidates | How to compare job postings against live market demand to remove wish-list bloat and verify competitiveness. |
-| **[Offline & Air-Gapped Setup](docs/air-gapped-deployments.md)** | Security & Enterprise Teams | Running CareerCrucible on local or approved enterprise LLMs with zero external telemetry. |
-| **[Complete Workflow Catalog](docs/usecases/README.md)** | Power Users | Master index of all **52 workflows** (**52 Available**) across 6 career and hiring roles. |
-| **[System Architecture Maps](docs/architecture/README.md)** | Architects & Maintainers | Visual diagrams of the foundation guardrails, two-sided hiring arena, and post-hire growth loop. |
+| **[9 Real-World Walkthroughs](docs/examples/README.md)** | Everyone | End-to-end stories across healthcare operations, college students, military transitions, career returnships, and blind hiring panels. |
+| **[Zero-Tech Setup Walkthrough](docs/examples/non_technical_setup_walkthrough.md)** | Everyday Users | How a non-technical job seeker organizes their experience once and runs a multi-day application campaign without touching code. |
+| **[Post-Hire Growth & Ramp-Up Plans](docs/beyond-job-hunting.md)** | Employees & Team Leads | Day-1 *"How to Work With Me"* charters, two-sided 30–60–90 day ramp-up plans, 1:1 impact digests, and promotion packets. |
+| **[Zero-PII Market Benchmarking](docs/market-benchmarking.md)** | Hiring Managers & Candidates | Compare job postings against live market demand using zero personal data to strip wish-list bloat. |
+| **[Offline & Air-Gapped Setup](docs/air-gapped-deployments.md)** | Security & Enterprise Teams | Running CareerCrucible on local or restricted corporate intranet LLMs with zero external telemetry. |
+| **[Complete Workflow Catalog](docs/usecases/README.md)** | Everyone | Master index of all **52 workflows (52 Available)** across 6 career and hiring roles. |
+| **[System Architecture Maps](docs/architecture/README.md)** | Architects & Tech Leads | Visual diagrams of the foundation guardrails, two-sided hiring arena, and post-hire growth loop. |
 
 ---
 
@@ -48,10 +65,10 @@ No coding, software installs, or special accounts required—just copy a prompt 
 <summary><strong>How It Works Under the Hood (Click to Expand)</strong></summary>
 
 ### Core Design Principles
-* **Zero-Install & Plain-Text First:** Runs inside any capable LLM chat interface using human-readable plain-text modules (*Structured Experience Profile*, *Behavioral Proof & STAR Module*, *Work-Style & Narratives Module*, and *Team Operating Profile*). You never need to write code or edit formatting syntax by hand—your AI reads and populates the files for you.
-* **Evidence-Over-Keywords:** Every claimed core skill requires concrete operational proof; missing skills are surfaced transparently as actionable study or onboarding targets.
+* **Zero-Install & Plain-Text First:** Runs inside any capable LLM chat interface using human-readable plain-text modules (*Structured Experience Profile*, *Behavioral Proof & STAR Module*, *Work-Style & Narratives Module*, and *Team Operating Profile*). You never need to write code or edit formatting syntax by hand—your AI reads and populates the modules for you.
+* **Evidence-Over-Keywords:** Every core claimed skill requires concrete operational proof; missing skills are surfaced transparently as actionable study or onboarding targets.
 * **Symmetric Two-Way Calibration:** Evaluates both candidates and teams across verified outcomes and day-to-day working norms.
-* **Human-in-the-Loop Guardrails:** Enforces strict job-title integrity, concise bullet limits (`28` words max), and privacy/OPSEC boundaries.
+* **Human-in-the-Loop Guardrails:** Enforces strict job-title integrity, concise bullet limits, and privacy/OPSEC boundaries.
 
 </details>
 
