@@ -8,7 +8,7 @@
 
 | ID | Use Case | Workflow Summary | Status | Anchor / Example |
 | :--- | :--- | :--- | :--- | :--- |
-| **`UC-CN-01`** | Discover Matching Target Roles | Match verified core capabilities and location/work-mode preferences against active job openings with gaps flagged upfront. | Available | [`elena_vance.md`](../examples/elena_vance.md) |
+| **`UC-CN-01`** | Discover Matching Roles & Market Heat Map | Match verified core capabilities against active openings and benchmark demand via a **Market Demand & Calibration Heat Map** comparing Skill Demand (`>= 70%` table stakes vs. differentiators), Talent Supply, Compensation Calibration, and **Unrealistic Job Posting** friction (with graceful `N/A` telemetry fallback offline). | Available | [`market-benchmarking.md`](../market-benchmarking.md), [`elena_vance.md`](../examples/elena_vance.md) |
 | **`UC-CN-02`** | Pre-Application Company & Culture Brief | Triangulate public employer signals against your working-style norms and generate 3 sharp due-diligence questions. | Available | [`elena_vance.md`](../examples/elena_vance.md) |
 | **`UC-CN-03`** | Evaluate Dual-Axis Job Fit (`0–100%`) | Score Domain Fit and Work-Style Alignment separately alongside mandatory credential gates before writing a resume. | Available | [`elena_vance.md`](../examples/elena_vance.md), [`carlos_mendez_veteran.md`](../examples/carlos_mendez_veteran.md) |
 | **`UC-CN-04`** | Audit Skill Gaps, Certifications & Study Roadmap | Rank missing skills with free learning resources, industry certifications (with transparent fees), and a schedule-aware study syllabus. | Available | [`hannah_okafor_pivot.md`](../examples/hannah_okafor_pivot.md) |

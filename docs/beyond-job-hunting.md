@@ -17,18 +17,18 @@ Load your core session guardrails alongside the matching **Post-Hire Growth Trac
 | **Team Skill-Matrix & Bottleneck Audit** | Team Capability Audit Track | 4–10 Anonymized *Structured Experience Profile* skill inventories (+ optional *Team Operating Profile*) |
 | **Calibrate Job Requisition Before Posting** | Team Capability Audit Track | Rough Hiring Manager Notes + 3–5 Market Reference Job Descriptions (+ optional *Team Operating Profile*) |
 
-> **Multi-Week Ramp-Up Tip:** Use the **30–60–90 Day Onboarding Tracker** (`tasks_template.md`) to carry pre-hire skill gaps, peer-mentor pairings, and milestone checkoffs across separate AI chat sessions.
+> **Multi-Week Ramp-Up Tip:** Use the **30–60–90 Day Onboarding Tracker** (or its built-in **Zero-YAML Frontline Card** for clinical, trades, and shift teams) to carry interview-flagged ramp priorities, peer-mentor pairings, and milestone checkoffs across separate AI chat sessions.
 
 ---
 
 ## 1. Two-Sided 30–60–90 Day Onboarding & Ramp-Up Plans
-Most hiring workflows discard interview notes the moment an offer is signed—forcing new hires and managers to start onboarding from scratch. Because **CareerCrucible** already captures verified strengths, interview gap diagnostics, and team operating norms across both sides of the table, it bridges the gap from *Offer Accepted* to *Productive at Day 90*.
+Most hiring workflows discard interview notes the moment an offer is signed—forcing new hires and managers to start onboarding from scratch. Because **CareerCrucible** carries forward verified strengths, interview-flagged gap diagnostics, and unified team operating norms across both sides of the table, it bridges the gap from *Offer Accepted* to *Productive at Day 90*—and automatically promotes closed onboarding gaps into your *Structured Experience Profile* during bi-weekly 1:1 digests (`UC-IC-08`).
 
 * **For Hiring Managers (`UC-HM-13`):**
-  * **Inputs:** Finalist's normalized profile + interview gap notes + *Team Operating Profile*.
+  * **Inputs:** Finalist's normalized profile + interview-flagged 30-day ramp priorities + *Team Operating Profile* (or plain-text Frontline Calibration Card).
   * **What CareerCrucible Delivers:** A structured 30–60–90 day manager onboarding plan covering Days 1–30 context/norms, Days 31–60 targeted gap closure with peer-mentor pairings, and Days 61–90 first full-ownership milestones.
 * **For New Hires (`UC-IC-07`):**
-  * **Inputs:** *Structured Experience Profile* + *Behavioral Proof & STAR Module* + Target Job Description (+ optional Manager *"How to Work With Me"* charter).
+  * **Inputs:** *Structured Experience Profile* + *Work-Style & Narratives Module* (or plain-text Onboarding Card) + Target Job Description (+ optional *Team Operating Profile*).
   * **What CareerCrucible Delivers:** A self-directed 30–60–90 day learning and quick-win roadmap that turns pre-hire upskilling gaps into early, documented deliverables.
 
 ---

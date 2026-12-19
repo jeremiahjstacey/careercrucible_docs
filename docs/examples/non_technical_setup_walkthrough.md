@@ -8,12 +8,13 @@
 
 ## 1. The 5-Minute "One-Folder" Desktop Setup
 
-Jordan has never used a command line, Git, or structured plain-text schemas. Starting from their extracted **CareerCrucible** starter folder, Jordan copies just **4 starter files** into a single Desktop folder (`Desktop/My-CareerCrucible/`):
+Jordan has never used a command line, Git, or structured plain-text schemas. Starting from their extracted **CareerCrucible** starter folder, Jordan copies just **3 starter files** into a single Desktop folder (`Desktop/My-CareerCrucible/`) for Session 1:
 
 1. **Base Session Guardrails** *(core truthfulness, title integrity, and privacy rules)*
 2. **Candidate Career Track Playbook** *(job-fit scoring, upskilling, and resume tailoring workflows)*
 3. **Blank Core Resume Profile** *(master career history and skills template)*
-4. **Optional Multi-Day Campaign Checklist** *(plain-text progress tracker)*
+
+*(Once Jordan finishes Session 1 and moves into multi-day job applications, CareerCrucible automatically scaffolds an optional **Multi-Day Campaign Checklist** to save in the same folder.)*
 
 > **Why This Works for Non-Technical Users:** Putting everything in one Desktop folder eliminates hunting across nested subdirectories every time Jordan opens a chat window—and keeps every file 100% local on Jordan's computer.
 

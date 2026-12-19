@@ -23,6 +23,8 @@
 | **Skill Gap & Upskilling Discovery** | **Works from model knowledge (no live link checks)** | Without internet access, offline models cannot verify live URLs. Ask the model to output **skill topics, official documentation names, or internal training subjects** rather than clickable links. |
 | **`.docx` Document Export** | **Depends on chat environment** | If your intranet chat UI lacks a file-generation sandbox, instruct the model to output **clean Markdown** and convert locally via Word or Pandoc. |
 | **Smaller Local Models (7B–14B parameters)** | **High reliability via modular inputs** | Provide **only** the specific plain-text profile sections needed for the active step rather than pasting everything at once to keep context windows lean. |
+| **Large Profile Updates (`> 250` lines)** | **Compact `Before / After` diff patches** | Instead of re-streaming entire long profiles inside constrained local context windows, CareerCrucible emits targeted `<= 40`-line `Before / After` patch blocks while preserving all existing entry IDs intact. |
+| **Market Demand & Calibration Heat Map** | **Graceful `N/A` telemetry fallback** | Live market supply and compensation percentiles default cleanly to `N/A` (never invented offline), while structural **Unrealistic Job Posting** friction still evaluates requirement density from pasted job descriptions. |
 
 ---
 

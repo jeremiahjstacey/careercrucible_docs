@@ -20,6 +20,7 @@ Instead of rewriting resumes or hiring notes from scratch for every application 
 * **Dual-Axis Fit Calibration:** Evaluating a candidate against a role across **two independent axes** rather than one inflated percentage score:
   1. **Domain & Technical Fit:** How well your verified skills and past outcomes match the role's core execution needs.
   2. **Work-Style & Environment Fit:** How well your collaboration habits and operating preferences match the team's real day-to-day environment.
+* **Market Demand & Calibration Heat Map:** A compact 5-column diagnostic matrix used in zero-PII market benchmarking to compare **Skill Demand** (`>= 70%` Table Stakes, `35%–69%` Differentiators, `< 35%` Nice-to-Haves), **Talent Supply**, **Compensation Calibration**, and **Unrealistic Job Posting** friction—with graceful `N/A` fallback for live telemetry in air-gapped environments.
 * **Unverified Claims (Buzzword Gaps):** Skills or traits listed on a resume or job application that lack concrete proof metrics or project artifacts—automatically flagged so candidates can add proof or prepare honest interview answers.
 * **Active Upskilling Roadmap:** A time-boxed, free-resource study and mini-project plan generated to close specific skill gaps identified during a fit audit. Once you build a verifiable artifact, that skill is promoted into your *Structured Experience Profile*.
 
@@ -29,8 +30,10 @@ Instead of rewriting resumes or hiring notes from scratch for every application 
 * **Blind Evidence Screening:** Evaluating anonymized candidate work history and verified outcomes against a calibrated rubric *before* seeing names, demographics, or pedigree signals—reducing halo bias and keyword filtering.
 * **1–5 Rubric Anchors:** Behavioral scoring criteria defined before interviews begin, pairing every score (`1` through `5`) with concrete observable evidence so interviewers grade consistently.
 * **Anchor Drift:** When individual interviewers gradually shift away from agreed rubric standards or rely on ungrounded "gut feel" across a hiring loop—detected via side-by-side scorecard audits.
+* **Unrealistic Job Posting (Employer Wish-List Bloat):** A four-tier requisition friction rating (*Low*, *Moderate*, *High*, or *Severe*—sometimes called a "unicorn" requisition) triggered when a job posting combines multiple scarce or competing skills (`< 35%` market overlap) or pairs high-demand requirements with below-market compensation—flagging a posting flaw for candidates and prompting hiring managers to trim wish-list bloat or recalibrate pay bands.
 * **Single-Point-of-Failure (SPOF) Capability Matrix:** A privacy-safe team skill audit identifying critical systems, processes, or workflows where only one person holds deep practitioner mastery—guiding cross-training pairs and targeted hiring requisitions.
 * **Scope Evolution Delta Report:** A side-by-side comparison separating an employee's original hiring job description from the net-new leadership, cross-team, and high-stakes ownership they have taken on over time—used to ground promotion packets and re-leveling cases.
+
 
 ---
 

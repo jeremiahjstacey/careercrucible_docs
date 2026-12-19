@@ -10,8 +10,8 @@ This directory catalogs every user workflow supported by **CareerCrucible**—fr
 | :--- | :--- | :---: | :--- |
 | **[Application User](application_user.md)** | Session setup, rule precedence, privacy boundaries, and continuous improvement | **6** | **6 Available** |
 | **[Student / Early-Career Applicant](student_applicant.md)** | Translating coursework and campus clubs into capability proof, scoping portfolio builds, and 1-page resumes | **4** | **4 Available** |
-| **[Job Candidate](candidate.md)** | Dual-axis job-fit scoring, company culture research, project artifact extraction, gap-targeted upskilling, layoff triage, and interview prep | **13** | **13 Available** |
-| **[Hiring Manager / Team Lead](hiring_manager.md)** | Team operating baselines, market benchmarking, recruiter intake briefs, blind resume review, 4-tier interview guides, and 30-60-90 day onboarding | **14** | **14 Available** |
+| **[Job Candidate](candidate.md)** | Market demand heat maps, dual-axis job-fit scoring, company culture research, project artifact extraction, gap-targeted upskilling, layoff triage, and interview prep | **13** | **13 Available** |
+| **[Hiring Manager / Team Lead](hiring_manager.md)** | Team operating baselines, market & unrealistic-posting calibration heat maps, recruiter intake briefs, blind resume review, 4-tier interview guides, and 30-60-90 day onboarding | **14** | **14 Available** |
 | **[Interview Panelist](interview_panel.md)** | Blind resume review, evidence-validated interview guides, `1–5` scoring rubrics, structured reference checks, and post-loop calibration | **7** | **7 Available** |
 | **[Employee / Internal Contributor](employee.md)** | Day-1 onboarding charters, 30-60-90 day ramp-up roadmaps, 1:1 win digests, promotion packets, and role-evolution audits | **8** | **8 Available** |
 | **Total Across All Roles** | **Complete Two-Sided Career & Hiring Lifecycle** | **52** | **52 Available** |

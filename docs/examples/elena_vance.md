@@ -2,7 +2,7 @@
 
 # Walkthrough: Elena Vance *(Non-Tech Healthcare Operations)*
 
-**Tracks Demonstrated:** Candidate Track (Intake, Decision-First Fit Audit, Upskilling, Resume/Cover Letter, Interview Prep) → Hiring Panel Track (Blind Normalization & Ranking) → Post-Hire Growth (*"How to Work With Me"* Onboarding)  
+**Tracks Demonstrated:** Candidate Track (Intake, Decision-First Fit Audit, Upskilling, Resume/Cover Letter, Interview Prep) → Hiring Panel Track (Blind Normalization & Ranking) → Post-Hire Growth (*"How to Work With Me"* & 30–60–90 Onboarding)  
 **Domain:** Outpatient Healthcare Operations *(Zero coding or IT background)*
 
 ---
@@ -99,8 +99,8 @@ On the employer side, the hiring panel runs incoming applicants through **Blind 
 | **Candidate B** *(Buzzword Artist)* | Supported clinic scheduling workflows. | *"Spearheaded strategic P&L optimization," "Expert in Lean Six Sigma"* (zero metrics). | **#3 — Do Not Advance** *(Fails Evidence-Over-Keywords)* |
 
 ---
-## Stage 6: Post-Hire Day-1 Onboarding Charter
-After receiving the offer, Elena reuses the exact same plain-text profile to share a Day-1 collaboration guide with her 14 providers and 10 front-office teammates:
+## Stage 6: Post-Hire 30–60–90 Gap Closure & Day-1 Onboarding Charter
+After receiving the offer, the hiring panel's flagged **$1.2M budget variance** gap carries directly into Elena's two-sided **30–60–90 Day Onboarding Plan** (pairing her with Clinic Finance for monthly cost-center reviews—and automatically promoting budget variance into her *Structured Experience Profile* once verified in bi-weekly 1:1 digests). Alongside her ramp plan, Elena reuses her profile to share a Day-1 collaboration guide with her 14 providers and 10 front-office teammates:
 
 > ### What I Do & How to Work With Me: Elena Vance
 > **Role:** Clinic Operations Manager | Outpatient Primary Care  
