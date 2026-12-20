@@ -17,6 +17,7 @@ Instead of rewriting resumes or hiring notes from scratch for every application 
 
 ## 2. Candidate & Career Calibration Terms
 * **Evidence-Over-Keywords:** CareerCrucible's foundational guardrail. Skills and claims only count when backed by verifiable outcomes, deliverables, or artifacts—never by listing buzzwords alone.
+* **First-Principles Capability Translation (Three-Bucket Gap Taxonomy):** CareerCrucible's method for evaluating missing job requirements without binary keyword penalties or fabricated claims—separating gaps into **Tool / System Translation Gaps** (verified mastery in an adjacent platform bridged honestly via a 14-day tool ramp), **Scale / Scope Gaps** (proven workflow at smaller volume flagged as a 30-day onboarding pairing target), and **Core Capability / Statutory Blockers** (strict gates where no valid equivalent exists).
 * **Dual-Axis Fit Calibration:** Evaluating a candidate against a role across **two independent axes** rather than one inflated percentage score:
   1. **Domain & Technical Fit:** How well your verified skills and past outcomes match the role's core execution needs.
   2. **Work-Style & Environment Fit:** How well your collaboration habits and operating preferences match the team's real day-to-day environment.
@@ -29,6 +30,7 @@ Instead of rewriting resumes or hiring notes from scratch for every application 
 ## 3. Hiring Panel & Organizational Terms
 * **Blind Evidence Screening:** Evaluating anonymized candidate work history and verified outcomes against a calibrated rubric *before* seeing names, demographics, or pedigree signals—reducing halo bias and keyword filtering.
 * **1–5 Rubric Anchors:** Behavioral scoring criteria defined before interviews begin, pairing every score (`1` through `5`) with concrete observable evidence so interviewers grade consistently.
+* **Analogous Probes & "Listen For" Checklists:** Tool-agnostic interview questions paired with a 3-bullet concept verification checklist used when a candidate holds verified mastery in an accepted adjacent tool—enabling any panelist to test underlying operational judgment rather than syntax trivia.
 * **Anchor Drift:** When individual interviewers gradually shift away from agreed rubric standards or rely on ungrounded "gut feel" across a hiring loop—detected via side-by-side scorecard audits.
 * **Unrealistic Job Posting (Employer Wish-List Bloat):** A four-tier requisition friction rating (*Low*, *Moderate*, *High*, or *Severe*—sometimes called a "unicorn" requisition) triggered when a job posting combines multiple scarce or competing skills (`< 35%` market overlap) or pairs high-demand requirements with below-market compensation—flagging a posting flaw for candidates and prompting hiring managers to trim wish-list bloat or recalibrate pay bands.
 * **Single-Point-of-Failure (SPOF) Capability Matrix:** A privacy-safe team skill audit identifying critical systems, processes, or workflows where only one person holds deep practitioner mastery—guiding cross-training pairs and targeted hiring requisitions.

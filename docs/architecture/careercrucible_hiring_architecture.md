@@ -77,7 +77,7 @@ sequenceDiagram
 
     rect rgb(254, 235, 200)
         Note over C,E: Phase 4: Offer, Negotiation & Post-Hire Continuity
-        E->>CC: [E6] Offer Approval & Extension<br/>🟢 UC-HM-10 Promotion & Re-Leveling Packet
+        E->>CC: [E6] Offer Approval & Extension<br/>🟢 UC-HM-11 Post-Loop Hiring Summary & Offer Memo
         C->>CC: [C7] Negotiation & Acceptance<br/>🟢 UC-CN-10 Benchmark Offer & Negotiation Brief
         C<<->>E: [C7 ↔ E6] Transparent Offer & Negotiation
         Note over C,E: Offer Accepted (Hired)
@@ -88,6 +88,7 @@ sequenceDiagram
         end
         C<<->>E: Frictionless Day-1 Working Norms & Ramp-Up
     end
+
 ```
 
 > **Status Key:**
@@ -99,11 +100,11 @@ sequenceDiagram
 
 | Stage | Old Friction | CareerCrucible Fix | Key Workflows |
 | :--- | :--- | :--- | :--- |
-| **Role & Fit** | Vague "unicorn" JDs & keyword games | Scores **verified results** + **working style** on both sides | `UC-CN-03` ↔ `UC-HM-04` |
-| **Applications** | Resume black hole & AI buzzword bloat | Realistic JDs & recruiter briefs paired with blind-reviewed proof | `UC-HM-09/14` & `UC-IP-06` |
-| **Interviews** | Unstructured "gotcha" questions | Candidates prep known gaps; panels probe with `1–5` rubrics & reference checks | `UC-CN-07` ↔ `UC-HM-05` / `UC-IP-07` |
+| **Role & Fit** | Vague "unicorn" JDs & binary keyword filters | Scores **verified results** (including adjacent-tool equivalents) + **working style** on both sides | `UC-CN-03` ↔ `UC-HM-04` |
+| **Applications** | Resume black hole & AI buzzword bloat | Realistic JDs & recruiter briefs paired with blind-reviewed proof and honest capability bridges | `UC-HM-09/14` & `UC-IP-06` |
+| **Interviews** | Unstructured "gotcha" & syntax-trivia questions | Candidates prep known gaps; panels probe with analogous questions, `1–5` rubrics & reference checks | `UC-CN-07` ↔ `UC-HM-05` / `UC-IP-07` |
 | **Feedback & Offer** | Radio silence & blind negotiation | Calibrated debriefs & market-grounded offer briefs | `UC-HM-06/11` ↔ `UC-CN-08/10` |
-| **Day-1 & 90-Day Ramp-Up** | Starting expectations from scratch | Matching *"How to Work With Me"* charters & 30–60–90 day plans | `UC-IC-01/07` ↔ `UC-HM-08/13` |
+| **Day-1 & 90-Day Ramp-Up** | Starting expectations from scratch | Matching *"How to Work With Me"* charters & gap-targeted 30–60–90 day plans | `UC-IC-01/07` ↔ `UC-HM-08/13` |
 
 ---
 

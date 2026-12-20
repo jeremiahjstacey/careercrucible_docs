@@ -54,6 +54,10 @@ CareerCrucible generates a structured 45-minute interview guide so every panelis
 
 * **Depth & Ownership Probe (Candidate A):** *"Walk us through how you cut deployment lead time from 3 days to 25 minutes—what broke during the rollout, and how did you get product teams to trust automated gates?"*
 * **Unverified / Scale Gap Probe (Candidate A):** *"Your production clusters have been single-region so far. How would you design state synchronization and failover if we expanded to active-active multi-region next year?"*
+  * **Listen For (Quick Verification Checklist):**
+    * [ ] **Data Consistency & Replication Lag:** Explains how stateful databases/queues replicate across regions and what happens during split-brain or network partitions.
+    * [ ] **Traffic Routing & Health Checks:** Describes DNS/load-balancer failover triggers without relying on manual engineer intervention.
+    * [ ] **Blast-Radius Containment:** Identifies rollback or circuit-breaker guardrails so a bad deploy doesn't cascade across both regions simultaneously.
 * **Operating-Style Fit Probe (Candidate C):** *"In our 8-person squad, developers ping us directly in chat and co-author RFCs rather than filing formal tickets. Tell us about a time you adapted when structured handoffs weren't available."*
 * **Calibrated `1–5` Scoring Anchors (Shared Across All Panelists):**
   * **`1` (Red Flag):** Relies on vague buzzwords (*"we used best practices"*) or blames other teams for bottlenecks.

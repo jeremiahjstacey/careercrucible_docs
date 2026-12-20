@@ -51,7 +51,8 @@ Compare the candidates against the role requirements below and give me:
 
 ## Why CareerCrucible Stands Out
 
-* **Zero AI Resume Fluff:** Enforces strict *Evidence-Over-Keywords* guardrails—keeping every resume bullet under 28 words, rejecting fabricated metrics, and separating proven outcomes from buzzwords.
+* **Zero AI Resume Fluff:** Enforces strict **Evidence-Over-Keywords** guardrails—keeping every resume bullet under 28 words, rejecting fabricated metrics, and separating proven outcomes from buzzwords.
+* **First-Principles Capability Translation:** Bridges verified mastery in adjacent tools or workflows (e.g., Cerner to Epic, Manhattan WMS to SAP, Ansible to Terraform) into honest resume framing, 14-day tool ramp plans, and calibrated interview probes—while transparently flagging true gaps when no equivalent exists.
 * **100% Local-First Privacy:** Your plain-text profile files stay completely on your local device with zero central servers, SaaS lock-in, or subscription fees.
 * **Two-Sided Calibration (Candidates + Hiring Teams):** Candidates get decision-first fit audits and gap-targeted interview prep; hiring teams get blind resume screening, calibrated `1–5` rubrics, and structured reference-check guides.
 * **Goes Far Beyond Job Hunting:** Reuse the exact same profile modules after you get hired to generate Day-1 *"How to Work With Me"* charters, 30–60–90 day onboarding plans, single-point-of-failure team skill audits, and promotion packets.

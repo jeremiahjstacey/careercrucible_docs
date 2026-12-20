@@ -36,9 +36,9 @@ Hannah had spent a decade in public education and struggled to translate her cla
 * **Skill Fit:** `~79%` *(4 of 5 core instructional design requirements verified; 1 corporate tooling gap in Articulate Storyline/Rise)*
 * **Culture Fit:** `~91%` *(4 of 4 team operating norms aligned — high-ownership builder who turns scattered instructional practices into repeatable, measurable systems)*
 
-**Your 10 years of curriculum architecture, +16 percentage-point assessment gain, district-wide Canvas LMS authoring, and 8-instructor rubric calibration satisfy the core instructional design fundamentals.** If you pursue this role, focus your application and interviews on closing two translation gaps:
-* **Corporate Authoring Software:** Demonstrating a self-built sample onboarding module in Articulate Rise/Storyline (or comparable SCORM authoring tools) alongside your Canvas LMS production work.
-* **Corporate L&D Terminology:** Mapping your standardized district pass-rate tracking directly to **ADDIE** design phases and **Kirkpatrick Level 2/3** learning evaluation metrics.
+**Your 10 years of curriculum architecture, +16 percentage-point assessment gain, district-wide Canvas LMS authoring, and 8-instructor rubric calibration satisfy the core instructional design fundamentals.** If you pursue this role, focus your application and interviews on closing two low-risk **Tool / System Translation Gaps** (via a **14-day tool/workflow ramp**):
+* **Corporate Authoring Software (`Canvas LMS -> Articulate Rise/Storyline`):** Demonstrating a self-built sample onboarding module in Articulate Rise/Storyline (or comparable SCORM authoring tools) grounded in your verified Canvas LMS production workflow—without claiming prior corporate Articulate ownership.
+* **Corporate L&D Terminology (`District Assessment -> ADDIE & Kirkpatrick`):** Mapping your standardized district pass-rate tracking directly to **ADDIE** design phases and **Kirkpatrick Level 2/3** learning evaluation metrics.
 
 ---
 
