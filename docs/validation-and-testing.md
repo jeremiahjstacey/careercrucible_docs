@@ -47,6 +47,8 @@ To ensure domain-agnostic reliability beyond white-collar tech roles, all three 
 * **Emergency Layoff / Rapid Evidence Salvage:** Streamlined intake to capture raw metrics and scrub proprietary or patient-identifiable details quickly before system access ends.
 * **Multi-Session Handoffs, Active-Work Overlays & Asymmetric I/O:** Verified that cross-session checklists, dual-path **Session Handoff Boxes**, and optional active-work overlays preserve existing entry identifiers intact, emitting all in-chat updates as compact `<= 100`-line Named Mutation Cards while isolating full-file consolidations and document exports into clean sessions.
 * **Air-Gapped & Local `7B–14B` Models:** Validated low-context offline execution via deterministic workflow section slicing, zero web calls, clean Markdown fallbacks, and strict `<= 28-word` bullet caps.
+* **Two-Sided Root-Capability & Synonym Parity:** Validated across healthcare, logistics, and technical scenarios that targeted resumes elevate verified shared parent disciplines (such as Infrastructure as Code or EHR Clinical Documentation) without claiming unverified sibling tools, market benchmarks cluster sibling tools by root capability, and interview guides pair tool-agnostic analogous probes with structured verification checklists.
+
 
 ---
 ## 3. Key UX & Trust Improvements Delivered

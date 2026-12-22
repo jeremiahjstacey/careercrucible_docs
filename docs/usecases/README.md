@@ -32,7 +32,7 @@ flowchart LR
     subgraph Shared ["Shared Evidence & Guardrail Layer"]
         S1["Evidence-Over-Keywords<br/>(Real Proof Required)"]
         S2["Title & Credential Honesty<br/>(No Inflated Claims)"]
-        S3["Honest Calibration<br/>(Strengths + Real Gaps)"]
+        S3["Two-Sided Root Parity<br/>(Shared Capabilities + Analogous Probes)"]
     end
 
     subgraph Hiring ["Hiring Side (Team Operating Profile)"]
