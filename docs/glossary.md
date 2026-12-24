@@ -23,7 +23,8 @@ Instead of rewriting resumes or hiring notes from scratch for every application 
   2. **Work-Style & Environment Fit:** How well your collaboration habits and operating preferences match the team's real day-to-day environment.
 * **Market Demand & Calibration Heat Map:** A compact 5-column diagnostic matrix used in zero-PII market benchmarking to compare **Skill Demand** (`>= 70%` Table Stakes, `35%–69%` Differentiators, `< 35%` Nice-to-Haves), **Talent Supply**, **Compensation Calibration**, and **Unrealistic Job Posting** friction—with graceful `N/A` fallback for live telemetry in air-gapped environments.
 * **Unverified Claims (Buzzword Gaps):** Skills or traits listed on a resume or job application that lack concrete proof metrics or project artifacts—automatically flagged so candidates can add proof or prepare honest interview answers.
-* **Active Upskilling Roadmap:** A time-boxed, free-resource study and mini-project plan generated to close specific skill gaps identified during a fit audit. Once you build a verifiable artifact, that skill is promoted into your *Structured Experience Profile*.
+* **Active Upskilling Roadmap:** A time-boxed, free-resource study and mini-project plan generated to close specific skill gaps identified during a fit audit. Once you build a verifiable artifact, that skill is promoted into your *Structured Experience Profile*.* **Application & Interview Guide (3-File Application Package):** CareerCrucible's consolidated candidate prep document bundled alongside your tailored `Resume.docx` and `Cover_Letter.docx`—opening with a Page-1 Table of Contents covering your Fit & Gap Audit, Company Snapshot, 14-Day Study Plan, Outreach Scripts, Two-Way Interview Prep, and an offer-stage Negotiation Brief (with transparent Scope Notes whenever supplemental profile modules are omitted).
+
 
 ---
 

@@ -69,24 +69,25 @@ Every workflow across all six CareerCrucible roles (`52 / 52`) maps directly to 
 
 | Role Track | Workflows Traced | Regression Suite | Ergonomics & State TDD | Coverage |
 | :--- | :---: | :--- | :--- | :---: |
-| **Application User (Session & Guardrails)** | `UC-AU-01` – `UC-AU-06` (`6`) | `CN-01`–`CN-24`, `HP-01`–`HP-24`, `PH-01`–`PH-20` | `TDD-AU-01`–`02` | **6 / 6 (100%)** |
-| **Job Candidate** | `UC-CN-01` – `UC-CN-13` (`13`) | `CN-01`–`CN-24` | `TDD-CN-01`–`12` | **13 / 13 (100%)** |
+| **Application User (Session & Guardrails)** | `UC-AU-01` – `UC-AU-06` (`6`) | `CN-01`–`CN-24`, `HP-01`–`HP-24`, `PH-01`–`PH-20` | `TDD-AU-01`–`03` | **6 / 6 (100%)** |
+| **Job Candidate** | `UC-CN-01` – `UC-CN-13` (`13`) | `CN-01`–`CN-24` | `TDD-CN-01`–`14` | **13 / 13 (100%)** |
 | **Student / Early-Career Applicant** | `UC-ST-01` – `UC-ST-04` (`4`) | `CN-01`–`CN-24` | `TDD-ST-01` | **4 / 4 (100%)** |
-| **Hiring Manager / Team Lead** | `UC-HM-01` – `UC-HM-14` (`14`) | `HP-01`–`HP-24`, `PH-01`–`PH-20` | `TDD-HP-25`–`30`, `TDD-PH-21`–`26` | **14 / 14 (100%)** |
-| **Interview Panelist** | `UC-IP-01` – `UC-IP-07` (`7`) | `HP-01`–`HP-24` | `TDD-HP-25`–`30` | **7 / 7 (100%)** |
-| **Employee / Internal Contributor** | `UC-IC-01` – `UC-IC-08` (`8`) | `PH-01`–`PH-20` | `TDD-PH-21`–`26` | **8 / 8 (100%)** |
-| **Total Repository Coverage** | **52 / 52 Workflows** | **68 Orthogonal Cases** | **27 State/I/O Cases** | **100% Traced** |
+| **Hiring Manager / Team Lead** | `UC-HM-01` – `UC-HM-14` (`14`) | `HP-01`–`HP-24`, `PH-01`–`PH-20` | `TDD-HP-25`–`32`, `TDD-PH-21`–`28`, `E2E-CHAIN-01`–`03` | **14 / 14 (100%)** |
+| **Interview Panelist** | `UC-IP-01` – `UC-IP-07` (`7`) | `HP-01`–`HP-24` | `TDD-HP-25`–`32`, `E2E-CHAIN-01`–`03` | **7 / 7 (100%)** |
+| **Employee / Internal Contributor** | `UC-IC-01` – `UC-IC-08` (`8`) | `PH-01`–`PH-20` | `TDD-PH-21`–`28` | **8 / 8 (100%)** |
+| **Total Repository Coverage** | **52 / 52 Workflows** | **68 Orthogonal Cases** | **37 State/I/O & E2E Cases** | **100% Traced** |
+
 
 ### Complete 52-Workflow Verification Ledger
 
 | Workflow ID | Role & Workflow Name | Verifying Test Case IDs | Plain-English Guardrail Assertion | Status |
 | :--- | :--- | :--- | :--- | :---: |
 | **`UC-AU-01`** | **Application User:** Initialize Session & Select Track | `CN-01`, `HP-01`, `PH-01`, `TDD-AU-01` | Routes cold-start sessions in a single attachment action without exposing internal directories. | `Verified` |
-| **`UC-AU-02`** | **Application User:** Bootstrap Baseline Plain-Text Profile | `CN-01`–`24`, `TDD-AU-02` | Populates pure-data starter profiles without blank-page friction or embedded schema headers. | `Verified` |
+| **`UC-AU-02`** | **Application User:** Bootstrap Baseline Plain-Text Profile | `CN-01`–`24`, `TDD-AU-02`–`03` | Populates pure-data starter profiles from pasted resumes or blank-slate Q&A (with explicit academic opt-in) without embedded schema headers. | `Verified` |
 | **`UC-AU-03`** | **Application User:** Layer Custom Preferences & Target Context | `CN-02`–`06`, `HP-01`, `TDD-CN-01` | Merges active-work overlays and target postings in memory without overwriting core history. | `Verified` |
 | **`UC-AU-04`** | **Application User:** Resolve Formatting & Rule Conflicts | `CN-01`–`24`, `HP-08`, `PH-07` | Alerts users before overriding hard caps (`<= 28-word` bullets, title accuracy, rubric floors). | `Verified` |
 | **`UC-AU-05`** | **Application User:** Enforce Zero-PII / Offline Execution | `CN-14`, `HP-14`, `PH-09`, `TDD-HP-26`, `TDD-PH-22` | Strips PII/OPSEC strings and slices single workflows offline with `N/A` telemetry fallbacks. | `Verified` |
-| **`UC-AU-06`** | **Application User:** Export & Save Session Updates | `CN-01`–`24`, `TDD-CN-04`, `TDD-CN-08` | Emits compact `<= 100`-line Named Mutation Cards and dual-path Session Handoff Boxes. | `Verified` |
+| **`UC-CN-06`** | **Job Candidate:** Generate Proof-Only Tailored Resume & Cover Letter | `CN-15`–`16`, `TDD-CN-06`, `TDD-CN-14` | Exports ATS-safe resumes (`<= 28` words/bullet), 3-file Full Packages (`Application & Interview Guide`), and real contact headers in clean sessions. | `Verified` |
 | **`UC-CN-01`** | **Job Candidate:** Discover Matching Roles & Market Heat Map | `CN-01`–`04`, `TDD-CN-01` | Benchmarks demand, supply, compensation, and unrealistic postings with offline `N/A` fallback. | `Verified` |
 | **`UC-CN-02`** | **Job Candidate:** Pre-Application Company & Culture Brief | `CN-05`–`06`, `TDD-CN-02` | Triangulates public culture signals and emits a 1-line scope note if work-style data is omitted. | `Verified` |
 | **`UC-CN-03`** | **Job Candidate:** Evaluate Dual-Axis Job Fit (`0–100%`) | `CN-07`–`10`, `TDD-CN-03` | Scores technical execution and work-style fit separately while separating core must-haves from wish-list bloat. | `Verified` |
